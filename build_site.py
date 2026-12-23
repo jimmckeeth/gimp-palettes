@@ -12,7 +12,6 @@ import re
 import shutil
 import struct
 import sys
-import zipfile
 import zlib
 from base64 import b64encode
 from fnmatch import fnmatchcase
@@ -21,15 +20,12 @@ from math import ceil, sqrt
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
-from gpl_to_html import GimpPalette
+from gpl_convert import DEFAULT_COLUMNS, FORMATS, is_gap, make_zip, real_colors
+from gpl_to_html import GimpPalette, linkify
 
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / 'site'
-ASSETS = ['style.css', 'app.js', 'vendor']
-
-# Some palettes use fake colors to push the real ones into place.
-GAP_NAMES = {'empty', '(empty)', 'separator'}
-DEFAULT_COLUMNS = 16
+ASSETS = ['style.css', 'common.js', 'app.js', 'vendor']
 
 
 def slugify(text):
@@ -81,10 +77,6 @@ def repo_url_from_site(url):
     return 'https://github.com/{0}/{1}'.format(owner, repo)
 
 
-def is_gap(color):
-    return color.name.lower() in GAP_NAMES
-
-
 def oklab_lightness_chroma(color):
     '''Perceptual lightness (0..1) and chroma of an sRGB color.
 
@@ -129,29 +121,48 @@ def preview_layout(count, columns):
     return 'rows', columns, ceil(count / columns)
 
 
-def png_data_uri(pal, mode, width, height):
-    '''One pixel per color; the browser scales it up.'''
-    pixels = [bytearray(width * 4) for _ in range(height)]
-    for i, color in enumerate(pal.colors):
-        if is_gap(color):
-            continue
-        if mode == 'rows':
-            y, x = divmod(i, width)
-        else:
-            x, y = divmod(i, height)
-        pixels[y][x * 4:x * 4 + 4] = bytes((*color, 255))
-
+def png(width, height, color_type, rows):
     def chunk(kind, data):
         return (struct.pack('>I', len(data)) + kind + data
                 + struct.pack('>I', zlib.crc32(kind + data)))
 
-    png = (
+    return (
         b'\x89PNG\r\n\x1a\n'
-        + chunk(b'IHDR', struct.pack('>IIBBBBB', width, height, 8, 6, 0, 0, 0))
-        + chunk(b'IDAT', zlib.compress(b''.join(b'\0' + row for row in pixels), 9))
+        + chunk(b'IHDR', struct.pack('>IIBBBBB', width, height, 8, color_type, 0, 0, 0))
+        + chunk(b'IDAT', zlib.compress(b''.join(b'\0' + row for row in rows), 9))
         + chunk(b'IEND', b'')
     )
-    return 'data:image/png;base64,' + b64encode(png).decode('ascii')
+
+
+def pixel_grid(pal, mode, width, height, blank, to_pixel):
+    grid = [[blank] * width for _ in range(height)]
+    for i, color in enumerate(pal.colors):
+        y, x = divmod(i, width) if mode == 'rows' else reversed(divmod(i, height))
+        if not is_gap(color):
+            grid[y][x] = to_pixel(color)
+    return grid
+
+
+def png_data_uri(pal, mode, width, height):
+    '''One pixel per color; the browser scales it up.'''
+    grid = pixel_grid(pal, mode, width, height, bytes(4), lambda c: bytes((*c, 255)))
+    data = png(width, height, 6, [b''.join(row) for row in grid])
+    return 'data:image/png;base64,' + b64encode(data).decode('ascii')
+
+
+def social_image(pal):
+    '''The picture that appears when someone shares the page of a palette.'''
+    width, height, background = 1200, 630, bytes((240, 240, 240))
+    mode, columns, rows = preview_layout(len(pal.colors), pal.columns)
+    size = max(1, min((width - 80) // columns, (height - 80) // rows))
+    left = (width - size * columns) // 2
+    top = (height - size * rows) // 2
+    lines = [background * width] * top
+    for row in pixel_grid(pal, mode, columns, rows, background, bytes):
+        line = background * left + b''.join(color * size for color in row)
+        lines += [line.ljust(width * 3, background[:1])] * size
+    lines += [background * width] * (height - len(lines))
+    return png(width, height, 2, lines)
 
 
 def load_palettes(directory):
@@ -161,7 +172,7 @@ def load_palettes(directory):
             pal = GimpPalette.new_from_file(f, filename=path.name)
         pal.slug = slugify(path.stem)
         pal.columns = pal.columns or DEFAULT_COLUMNS
-        pal.real_colors = [c for c in pal.colors if not is_gap(c)]
+        pal.real_colors = real_colors(pal)
         if not pal.real_colors:
             sys.exit('{0}: has no colors'.format(path))
         palettes.append(pal)
@@ -217,11 +228,11 @@ def palette_to_card(pal):
     return '''\
 <article class="card" id="{slug}" data-category="{category}" data-count="{count}" data-named="{named}" \
 data-lightness="{lightness:.3f}" data-chroma="{chroma:.3f}" data-text="{text}">
-<a class="preview" href="?palette={slug}" tabindex="-1" aria-hidden="true" data-mode="{mode}">\
+<a class="preview" href="palette/{slug}/" tabindex="-1" aria-hidden="true" data-mode="{mode}">\
 <img src="{png}" width="{width}" height="{height}" alt=""></a>
-<h3><a class="open" href="?palette={slug}">{name}</a></h3>
+<h3><a class="open" href="palette/{slug}/">{name}</a></h3>
 <p>{colors}{with_names}</p>
-<a class="download" role="button" href="palettes/{file}" download aria-label="Download {name} as a .gpl file">Download .gpl</a>
+<a class="download" role="button" href="palettes/{file}" download aria-label="Download {name}, .gpl file">Download .gpl</a>
 </article>'''.format(
         slug=pal.slug,
         category=pal.category['id'],
@@ -242,6 +253,15 @@ data-lightness="{lightness:.3f}" data-chroma="{chroma:.3f}" data-text="{text}">
     )
 
 
+def render(template, values):
+    '''Fills in the {{placeholders}}, which can also be other templates.'''
+    def replace(match):
+        name = match.group(1)
+        return values[name] if name in values else render(name + '.html', values)
+    text = (SITE / template).read_text(encoding='utf-8')
+    return re.sub(r'\{\{(\w+)\}\}', replace, text).rstrip('\n')
+
+
 def render_index(palettes, categories, site_url, repo_url):
     nav, cards = [], []
     for category in categories:
@@ -256,25 +276,70 @@ def render_index(palettes, categories, site_url, repo_url):
             category['id'], name))
         cards.extend(palette_to_card(p) for p in members)
 
-    values = {
-        'site_url': escape(site_url),
+    return render('index.html', {
+        'title': 'GIMP palettes',
+        'description': '{0} color palettes to preview and download, for GIMP, Aseprite,'
+                       ' Krita, Inkscape, Adobe, Affinity and paint.net.'.format(len(palettes)),
+        'root': '',
+        'page_url': escape(site_url),
+        'image_url': escape(site_url + 'social.png'),
         'repo_url': escape(repo_url),
         'total': str(len(palettes)),
         'categories': '\n'.join(nav),
         'cards': '\n'.join(cards),
+        # app.js fills these in, for the palette in the zoom.
+        'gpl': '', 'adobe': '', 'aseprite': '', 'paintnet': '', 'paintnet_label': '.txt',
+    })
+
+
+def render_page(pal, site_url, repo_url):
+    colors = []
+    for number, color in enumerate(pal.colors, 1):
+        if is_gap(color):
+            continue
+        colors.append(
+            '<li id="c{0}" style="--c:{1}"><b>{2}</b><button type="button">{3}</button>'
+            '<button type="button">{1}</button></li>'.format(
+                number, color.prrggbb,
+                'Color {0}'.format(number) if color.name == 'Untitled' else escape(color.name),
+                ', '.join(str(x) for x in color)))
+    mode, width, height = preview_layout(len(pal.colors), pal.columns)
+    count = plural(len(pal.real_colors), 'color')
+    root = '../../'
+    page_url = '{0}palette/{1}/'.format(escape(site_url), pal.slug)
+    values = {
+        'title': escape(pal.name) + ' – GIMP palettes',
+        'description': escape('{0}: {1}. Preview it, copy its colors, or download it for GIMP,'
+                              ' Adobe, Affinity, Aseprite or paint.net.'.format(pal.name, count)),
+        'root': root,
+        'page_url': page_url,
+        'image_url': page_url + 'preview.png',
+        'repo_url': escape(repo_url),
+        'slug': pal.slug,
+        'name': escape(pal.name),
+        'summary': '{0}, {1} per row.'.format(count, pal.columns),
+        'category': escape(pal.category['name']),
+        'category_id': pal.category['id'],
+        'file': quote(pal.filename),
+        'png': png_data_uri(pal, mode, width, height),
+        'width': str(width),
+        'height': str(height),
+        'comments': '\n'.join('<p class="comment">{0}</p>'.format(linkify(escape(c)))
+                              for c in pal.comments if c),
+        'colors': '\n'.join(colors),
+        'gpl': root + 'palettes/' + quote(pal.filename),
     }
-    template = (SITE / 'index.html').read_text(encoding='utf-8')
-    return re.sub(r'\{\{(\w+)\}\}', lambda m: values[m.group(1)], template)
+    for name, (extension, _) in pal.converted.items():
+        values[name] = '{0}{1}/{2}.{3}'.format(
+            root, name, quote(Path(pal.filename).stem), extension)
+    values['paintnet_label'] = '.' + pal.converted['paintnet'][0]
+    return render('palette.html', values)
 
 
-def write_zip(filename, paths):
-    with zipfile.ZipFile(filename, 'w', zipfile.ZIP_DEFLATED) as z:
-        for path in paths:
-            # Fixed timestamp, so that the same palettes give the same file.
-            info = zipfile.ZipInfo('gimp-palettes/' + path.name, (1980, 1, 1, 0, 0, 0))
-            info.compress_type = zipfile.ZIP_DEFLATED
-            info.external_attr = 0o644 << 16
-            z.writestr(info, path.read_bytes())
+def fresh_directory(path):
+    '''Starts clean, so that removed or renamed palettes don't linger.'''
+    shutil.rmtree(path, ignore_errors=True)
+    path.mkdir()
 
 
 def build(output):
@@ -311,13 +376,40 @@ def build(output):
             shutil.copytree(source, output / name, dirs_exist_ok=True)
         else:
             shutil.copy(source, output / name)
-    # Start clean, so that removed or renamed palettes don't linger.
-    shutil.rmtree(output / 'palettes', ignore_errors=True)
-    (output / 'palettes').mkdir()
-    sources = [ROOT / 'palettes' / p.filename for p in palettes]
-    for path in sources:
-        shutil.copy(path, output / 'palettes')
-    write_zip(output / 'gimp-palettes.zip', sources)
+
+    fresh_directory(output / 'palettes')
+    files = [(p.filename, (ROOT / 'palettes' / p.filename).read_bytes()) for p in palettes]
+    for filename, data in files:
+        (output / 'palettes' / filename).write_bytes(data)
+    (output / 'gimp-palettes.zip').write_bytes(make_zip(
+        ('gimp-palettes/' + filename, data) for filename, data in files))
+
+    for pal in palettes:
+        pal.converted = {}
+    for name, convert in FORMATS.items():
+        fresh_directory(output / name)
+        files = []
+        for pal in palettes:
+            stem = Path(pal.filename).stem
+            extension, data = pal.converted[name] = convert(pal, stem)
+            files.append(('{0}.{1}'.format(stem, extension), data))
+            (output / name / files[-1][0]).write_bytes(data)
+        folder = 'gimp-palettes-' + name
+        (output / (folder + '.zip')).write_bytes(make_zip(
+            ('{0}/{1}'.format(folder, filename), data) for filename, data in files))
+
+    fresh_directory(output / 'palette')
+    for pal in palettes:
+        directory = output / 'palette' / pal.slug
+        directory.mkdir()
+        (directory / 'index.html').write_text(
+            render_page(pal, site_url, repo_url), encoding='utf-8')
+        (directory / 'preview.png').write_bytes(social_image(pal))
+    # The index borrows the picture of a colorful palette.
+    featured = max(palettes, key=lambda p: (min(256, p.how_many_unique_colors()), p.slug))
+    (output / 'social.png').write_bytes(social_image(featured))
+    urls = [site_url] + ['{0}palette/{1}/'.format(site_url, p.slug) for p in palettes]
+    (output / 'sitemap.txt').write_text('\n'.join(urls) + '\n', encoding='utf-8')
     print('Built {0} palettes into {1}/ for {2}'.format(
         len(palettes), output, site_url))
 

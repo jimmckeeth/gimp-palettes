@@ -32,7 +32,11 @@ address of the repository is worked out from it, unless `README.md` also has a
 The output contains:
 
 * `index.html`, `style.css`, `app.js` and `vendor/`: the page itself.
-* `palettes/*.gpl` and `gimp-palettes.zip`: the downloads.
+* `palettes/`, `adobe/`, `aseprite/`, `paintnet/` and `gimp-palettes*.zip`: the
+  downloads, in each format.
+* `palette/*/`: a page for each palette, with the image that appears when it is
+  shared.
+* `sitemap.txt`: the addresses of all the pages, for search engines.
 * `palettes.json`: every palette with its colors, used by the zoom.
 
 Colors named `Empty`, `(empty)` or `Separator` are treated as gaps in the
@@ -41,6 +45,43 @@ layout: they are left blank and not counted.
 To see the result, serve it with `python3 -m http.server --directory public`.
 Opening `index.html` directly is not enough, as browsers don't let local
 pages load `palettes.json`.
+
+## `gpl_convert.py`
+
+Converts palettes to the formats of other applications. `build_site.py` uses
+it for the downloads.
+
+```sh
+./gpl_convert.py -f adobe -d converted palettes/PICO-8.gpl
+```
+
+* `adobe`: Adobe Swatch Exchange (`.ase`), also for Affinity.
+* `aseprite`: a sprite with the palette, and one pixel per color. It uses the
+  `.aseprite` extension, as `.ase` would clash with Adobe's.
+* `paintnet`: a text file. paint.net only reads 96 colors per file and has no
+  names, so longer palettes become a `.zip` with several files.
+
+## `check_palettes.py`
+
+Checks that the palettes follow the conventions of this project. With `--fix`
+it also corrects the spacing, and adds the `Columns:` line if it is missing.
+
+```sh
+./check_palettes.py
+./check_palettes.py --fix palettes/SomePalette.gpl
+```
+
+## `check_links.py`
+
+Looks for dead links in the documentation and in the comments of the palettes,
+and suggests archived copies. Many sites refuse robots, so those that give
+other errors are listed separately, to be checked by hand. The
+[`links.yml`](.github/workflows/links.yml) workflow runs it once a month.
+
+```sh
+./check_links.py
+./check_links.py --host en.wikipedia.org
+```
 
 ## `gpl_to_html.py`
 

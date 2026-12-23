@@ -14,5 +14,7 @@ jobs:
       - uses: actions/checkout@v7
       - run: ./gpl_to_html.py --test
       - run: ./build_site.py --test
-      # Also fails if any palette can't be parsed.
+      - run: ./check_links.py --test
+      - run: ./check_palettes.py --test
+      - run: ./check_palettes.py
       - run: ./build_site.py --output public

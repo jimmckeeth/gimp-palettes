@@ -1,0 +1,21 @@
+name: links
+
+# Fails if there are dead links. The list is in the summary of the run.
+
+on:
+  schedule:
+    - cron: '17 5 3 * *'  # Once a month.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          set -o pipefail
+          ./check_links.py | tee -a "$GITHUB_STEP_SUMMARY"
