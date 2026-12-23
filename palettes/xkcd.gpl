@@ -4,925 +4,926 @@ Columns: 0
 # https://xkcd.com/color/rgb/
 # The 954 most common RGB monitor colors.
 # As defined by several hundred thousand participants in the xkcd color name survey.
+# In hue order
   0   0   0	black
-255 177 109	apricot
-140 255 158	baby green
-255 183 206	baby pink
-147 124   0	baby poop
-255 255 126	banana
-119   0   1	blood
-152   0   2	blood red
-123   0  44	bordeaux
-  1 255   7	bright green
-199  96 255	bright lavender
-255   8 232	bright magenta
+187  63  63	dull red
+ 75   1   1	dried blood
+132   0   0	dark red
+229   0   0	red
+154   2   0	deep red
+ 74   1   0	mahogany
+219  88  86	pastel red
+196  66  64	red dish
+253  89  86	grapefruit
+ 65   2   0	deep brown
+207  82  78	dark coral
+217  84  77	pale red
+252  90  80	coral
+200  90  83	dark salmon
+194 126 121	brownish pink
+ 29   2   0	very dark brown
+133  14   4	indian red
+255 121 108	salmon
+200 172 169	pinkish grey
+110  16   5	reddy brown
+153 117 112	red dish grey
+143  20   2	brick red
+239  64  38	tomato
+255 154 138	peachy pink
+250  66  36	orangey red
+160  54  35	brick
+255 244 242	very light pink
+158  54  35	brownish red
+242 158 142	blush
+244  50  12	vermillion
+255 111  82	orange pink
+236  45   1	tomato red
+159  35   5	burnt red
+248  72  28	red dish orange
+244  54   5	orangish red
+139  46  22	red brown
+254 169 147	light salmon
+255 120  85	melon
+175  47  13	rusty red
+170  39   4	rust red
+255 114  76	pinkish orange
+177 114  97	pinkish brown
+254  66  15	orange red
+253  60   6	red orange
+255 177 154	pale salmon
+182 106  80	clay
+222 126  93	dark peach
+146  43   5	brown red
+203 104  67	terracota
+127  43  10	red dish brown
+254  75   3	blood orange
+217 155 130	pinkish tan
+201 100  59	terracotta
+154  48   1	auburn
+189 108  72	adobe
+252 130  74	orangish
+151 138 132	warm grey
+156 109  87	brownish
+168  60   9	rust
+161  57   5	russet
+116  40   2	chestnut
+139  49   3	rust brown
+220  77   1	deep orange
+193  74   9	brick orange
 255  91   0	bright orange
-255   0  13	bright red
-  5 255 166	bright seagreen
-255 253   1	bright yellow
-157 255   0	bright yellow green
-168 121   0	bronze
-101  55   0	brown
-255 108 181	bubblegum
-255 105 175	bubblegum pink
- 97   0  35	burgundy
-255 255 129	butter
-255 253 116	butter yellow
-253 255  99	canary
-255 254  64	canary yellow
-255  99 233	candy pink
-255 127 167	carnation pink
+160  69  14	burntumber
+253 141  73	orange ish
  65  25   0	chocolate brown
-104   0  24	claret
-255  97  99	coral pink
-158   0  58	cranberry
+162 101  62	earth
+176  78  15	burntsienna
+255 176 124	peach
+240 131  58	dusty orange
+169  86  30	sienna
+198  81   2	dark orange
+192  78   1	burnt orange
+255 150  79	pastel orange
+205  89   9	rusty orange
+196  85   8	rust orange
+135  95  66	cocoa
+182  99  37	copper
+240 148  77	faded orange
+183  82   3	burntsiena
+172  79   6	cinnamon
+186 158 136	mushroom
+ 61  28   2	chocolate
+178 113  61	clay brown
+249 115   6	orange
+255 177 109	apricot
+152  94  43	sepia
+216 134  59	dull orange
+255 167  86	pale orange
+251 125   7	pumpkin orange
+157 118  81	mocha
+127  78  30	milk chocolate
+255 216 177	light peach
+203 119  35	brownish orange
+150  78   2	warm brown
+ 52  28   2	dark brown
+177 145 110	pale brown
+202 107   2	browny orange
+178  95   3	orangish brown
+190 100   0	orange brown
+171 126  76	tan brown
+225 119   1	pumpkin
+173 129  80	light brown
+165 126  82	puce
+127 104  78	dark taupe
+172 116  52	leather
+177  96   2	orangey brown
+167  94   9	rawumber
+253 170  72	light orange
+101  55   0	brown
+178 100   0	umber
+185 105   2	brown orange
+255 148   8	tangerine
+200 118   6	dirty orange
+127  81  18	medium brown
+255 166  43	mango
+253 177  71	butterscotch
+135 110  75	dull brown
+166 129  76	coffee
+185 162 129	taupe
+138 110  69	dirt
+131 101  57	dirt brown
+175 136  74	dark tan
+175 111   9	caramel
+134 119  95	brownish grey
+207 175 123	fawn
+122 106  79	greyish brown
+178 153 110	dust
+199 172 125	toupe
+154  98   0	rawsienna
+211 182 131	very light brown
+198 159  89	camel
+203 165  96	sand brown
+255 171  15	yellowish orange
+127 112  83	grey brown
+172 147  98	dark beige
+255 173   1	orange yellow
+242 171  21	squash
+ 96  70  15	mud brown
+201 174 116	sandstone
+239 180  53	macaroni and cheese
+255 229 173	palepeach
+168 143  89	dark sand
+178 122   1	golden brown
+209 178 111	tan
+254 178   9	saffron
+190 174 138	putty
+254 179   8	amber
+136  95   1	poo brown
+196 166  97	sandy brown
+252 176   1	yellow orange
+123  88   4	poop brown
+253 185  21	orange y yellow
+204 173  96	desert
+168 121   0	bronze
+172 126   4	mustard brown
+122  89   1	poop brown
+127  94   0	poop
+249 188   8	goldenrod
+191 144   5	ochre
+127  95   0	poop
+136 104   6	muddy brown
+255 197  18	sunflower
+252 192   6	marigold
+141 132 104	brown grey
+254 198  21	golden yellow
+251 221 126	wheat
+115  92  18	mud
+203 157   6	yellow ochre
+247 213  96	light mustard
+244 208  84	maize
+245 191   3	golden
+226 202 118	sand
+198 156   4	ocre
+174 139  12	yellowy brown
+155 122   1	yellowish brown
+253 222 108	pale gold
+173 165 135	stone
+168 164 149	greyish
+213 171   9	burnt yellow
+253 220  92	light gold
+148 119   6	puke brown
+142 118  24	hazel
+191 155  12	ocher
+143 115   3	poo
+181 148  16	dark gold
+175 168 139	bland
+241 218 122	sandy
+255 227 110	yellow tan
+183 148   0	yellow brown
+168 137   5	dark mustard
+219 180  12	gold
+230 218 166	beige
+173 144  13	baby poop brown
+252 225 102	sand yellow
+159 131   3	diarrhea
+155 143  85	dark khaki
+100  84   3	olive brown
+251 238 172	light tan
+171 144   4	baby poo
+147 124   0	baby poop
+178 151   5	brown yellow
+213 182  10	dark yellow
+255 218   3	sunflower yellow
+255 223  34	sun yellow
+206 179   1	mustard
+255 249 208	pale
+201 176   3	brownish yellow
+254 223   8	dandelion
+238 220  91	dull yellow
+255 243 154	dark cream
+253 238 115	sandy yellow
+210 189  10	mustard yellow
+191 172   5	muddy yellow
+165 163 145	cement
+125 113   3	ugly brown
+105  97  18	greenish brown
+105  96   6	greeny brown
+254 246 158	buff
+250 238 102	yellowish
+ 84  78   3	green brown
+208 193   1	ugly yellow
+194 183   9	olive yellow
+170 166  98	khaki
+255 252 196	eggshell
+252 246 121	straw
+112 108  17	brown green
+255 250 134	manilla
+205 197  10	dirty yellow
+221 214  24	piss yellow
+199 193  12	vomit yellow
+111 108  10	browny green
+255 249  23	sunny yellow
+254 252 175	parchment
+194 190  14	puke yellow
+255 253 120	custard
+255 253 116	butter yellow
+255 254 182	light beige
+255 253  55	sunshine yellow
+255 253   1	bright yellow
+255 254 122	light yellow
+255 254 113	pastel yellow
+255 254  64	canary yellow
+252 252 129	yellowish tan
+165 165   2	puke
+255 255 228	off white
+255 255 203	ivory
+255 255 132	pale yellow
+255 255  20	yellow
+255 255 126	banana
+255 255 129	butter
 255 255 194	cream
 255 255 182	creme
-140   0  15	crimson
-255 253 120	custard
-  0 255 255	cyan
-  0  82  73	dark blue green
-255 243 154	dark cream
-  0  45   4	dark forest green
-150   0  86	dark magenta
- 60   0   8	dark maroon
-  0   4  53	dark navy
-  0   2  46	dark navy blue
-132   0   0	dark red
- 65   2   0	deep brown
-154   2   0	deep red
-  0  85  90	deep teal
-254 255 202	ecru
-255 252 196	eggshell
-196 255 247	eggshell blue
-  6  82 255	electric blue
-168 255   4	electriclime
-255   4 144	electric pink
-170  35 255	electric purple
 254 255 127	faded yellow
-254   0   2	fire engine red
-  8 255   8	fluorescent green
- 10 255   2	fluro green
-  0 251 176	greenish turquoise
- 37 255  41	hot green
-255   2 141	hot pink
-203   0 245	hot purple
-214 255 250	ice
-215 255 254	ice blue
-255 255 203	ivory
-  0 147  55	kelley green
- 92 178   0	kermit green
-174 255 110	keylime
-253 255  82	lemon
 253 255  56	lemon yellow
-140 255 219	light aqua
-255 254 182	light beige
-172 255 252	light cyan
-118 255 123	light green
-202 255 251	light light blue
-200 255 176	light light green
-237 200 255	light lilac
-185 255 102	light lime green
-182 255 187	light mint
-255 216 177	light peach
-255 209 223	light pink
-255  71  76	light red
-255 197 203	light rose
-167 255 181	light seafoam green
-198 252 255	light sky blue
-255 254 122	light yellow
-194 255 137	light yellowish green
-170 255  50	lime
-194   0 120	magenta
- 74   1   0	mahogany
-255 166  43	mango
-255 250 134	manilla
-101   0  33	maroon
-255 120  85	melon
-115   0  57	merlot
-  2   0  53	midnight blue
-143 255 159	mint green
-  0  17  70	navy blue
-  4 217 255	neon blue
- 12 255  12	neon green
-255   7  58	neon red
-207 255   4	neon yellow
-255 255 228	off white
-190 100   0	orange brown
-255 111  82	orange pink
-255 173   1	orange yellow
-255 249 208	pale
-184 255 235	pale aqua
-183 255 250	pale cyan
-228 203 255	pale lilac
-177 255 101	pale lime green
-255 167  86	pale orange
-255 229 173	palepeach
-255 207 220	pale pink
-255 177 154	pale salmon
-255 255 132	pale yellow
-176 255 157	pastel green
-255 150  79	pastel orange
-255 186 205	pastel pink
-202 160 255	pastel purple
-255 254 113	pastel yellow
-255 176 124	peach
-255 154 138	peachy pink
-  0  95 106	petrol
-255 129 192	pink
-255 114  76	pinkish orange
-127  94   0	poop
-111 124   0	poop green
-255 178 208	powder pink
-  0  69 119	prussian blue
-  1  70   0	racing green
-154  98   0	rawsienna
-212 255 255	really light blue
-229   0   0	red
-140   0  52	red wine
-114   0  88	rich purple
- 75   0 110	royal purple
-255 121 108	salmon
-127  95   0	poop
-117 128   0	poop green
-157 193   0	snot green
-255   7 137	strong pink
-255 197  18	sunflower
-255 218   3	sunflower yellow
-255 249  23	sunny yellow
-255 253  55	sunshine yellow
-255 223  34	sun yellow
-116 133   0	swamp green
-255 148   8	tangerine
- 32   0 177	ultramarine
-178 100   0	umber
-  0   1  51	very dark blue
- 29   2   0	very dark brown
-213 255 255	very light blue
-209 255 189	very light green
-255 244 242	very light pink
-214 255 254	very pale blue
-165   0  85	violet red
- 21  46 255	vivid blue
-153   0 250	vivid purple
-255 255  20	yellow
-183 148   0	yellow brown
-255 171  15	yellowish orange
-255 227 110	yellow tan
-143 254   9	acid green
-254 179   8	amber
-154  48   1	auburn
+241 243  63	off yellow
+253 255  82	lemon
+253 255  99	canary
+162 164  21	vomit
+130 131  68	drab
+254 255 202	ecru
 250 254  75	banana yellow
-254  70 165	barbie pink
-254  75   3	blood orange
-  1 101 252	bright blue
- 65 253 254	bright cyan
- 45 254  84	bright light green
-101 254   8	bright lime green
-254   1 177	bright pink
-  2 204 254	bright sky blue
-  1 249 198	bright teal
- 15 254 249	bright turquoise
-192  78   1	burnt orange
-254 223   8	dandelion
-217   1 102	dark hot pink
-132 183   1	dark lime
-126 189   1	dark lime green
-220  77   1	deep orange
-203   1  98	deep pink
-192 113 254	easter purple
-  1 160  73	emerald
-178 122   1	golden brown
-254 198  21	golden yellow
-  1 192 141	green blue
- 42 254 183	greenish cyan
-  1 149  41	irish green
-191 254  40	lemon lime
- 83 254  92	light bright green
-254  47  74	lightish red
- 58  46 254	light royal blue
-137 254   5	lime green
-208 254  29	lime yellow
-206 179   1	mustard
-254   1 154	neon pink
-188  19 254	neon purple
-  1 123 146	ocean
-254  66  15	orange red
-  1 103 149	peacock blue
+106 110   9	brownish green
 146 153   1	pea soup
-136  95   1	poo brown
-225 119   1	pumpkin
-153   1  71	purple red
-176   1  73	raspberry
-254  44  84	red dish pink
-158   1 104	red violet
-190   1  60	rose red
-202   1  71	ruby
-254 178   9	saffron
-190   1  25	scarlet
-  1 180  76	shamrock
-254   2 162	shocking pink
-  1 136 159	teal blue
-236  45   1	tomato red
-  1  15 204	true blue
-208 193   1	ugly yellow
-155 122   1	yellowish brown
-252 176   1	yellow orange
-  2 216 233	aqua blue
-162 207 254	baby blue
-148 172   2	barf green
-254 130 140	blush pink
- 38 247 253	bright light blue
-135 253   5	bright lime
-190   3 253	bright purple
-173  10 253	bright violet
-185 105   2	brown orange
-202 107   2	browny orange
-254 246 158	buff
-253 177  71	butterscotch
-138 184 254	carolina blue
-207   2  52	cherry
-247   2  42	cherry red
- 36 122 253	clear blue
-  1 115 113	dark aquamarine
-  1  65 130	darkish blue
-198  81   2	dark orange
-160   2  92	deep magenta
-  1  84 130	deep sea blue
-  1 115 116	deep turquoise
- 33 252  13	electric green
-245 191   3	golden
-253  89  86	grapefruit
-205 253   2	greenish yellow
- 27 252   6	highlighter green
-  2 171  46	kelly green
-173 248   2	lemon green
-253 220  92	light gold
- 61 122 253	lightish blue
- 78 253  84	light neon green
-253 170  72	light orange
-196 254 130	light pea green
-254 169 147	light salmon
-160 254 191	light seafoam
-192   2  47	lipstick red
-252 192   6	marigold
-  1  56 106	marine blue
-159 254 176	mint
-253 141  73	orange ish
-177  96   2	orangey brown
-253 185  21	orange y yellow
-254 252 175	parchment
-162 191 254	pastel blue
-142 130 254	periwinkle
- 64 253  20	poison green
-122  89   1	poop brown
-165 165   2	puke
-  2   3 226	pure blue
-253  60   6	red orange
-  2  27 249	rich blue
-138 241 254	robinegg blue
-254 134 164	rosa
-254 123 124	salmon pink
-  2 193  77	shamrock green
-  3  57 248	vibrant blue
-253  70  89	watermelon
-128   1  63	wine
-  3  67 223	blue
-150 180   3	booger green
-143  20   2	brick red
-201 176   3	brownish yellow
-183  82   3	burntsiena
-157   2  22	carmine
-253 121 143	carnation
-116  40   2	chestnut
-252  90  80	coral
-169   3   8	darkish red
- 63   1  44	dark plum
-  1  77  78	dark teal
- 52   1  63	dark violet
-114 143   2	dark yellow green
-  4   2 115	deep blue
- 54   1  63	deep purple
- 62 130 252	dodger blue
- 75   1   1	dried blood
-140 253 126	easter green
-  2 143  30	emerald green
-245   4 201	hotmagenta
- 56   2 130	indigo
-123 253 199	light aquamarine
-118 253 168	light bluish green
-117 253  99	lighter green
- 86 252 162	light green blue
-239 192 254	light lavendar
-223 197 254	light lavender
-174 253 108	light lime
-204 253 127	light yellow green
-196 142 253	liliac
-  1  21  62	navy
-252 130  74	orangish
-178  95   3	orangish brown
-253 222 108	pale gold
-190 253 115	pale lime
-189 246 254	pale sky blue
-252  38  71	pinky red
-  8   4 249	primary blue
-251 125   7	pumpkin orange
-109 237 253	robins egg
-253 238 115	sandy yellow
- 83 252 161	sea green
-117 187 253	sky blue
-  2 147 134	teal
-  4 244 137	turquoise green
-173   3 222	vibrant purple
-150  78   2	warm brown
-156 187   4	bright olive
-193 253 149	celery
-  4 133 209	cerulean
-  5 110 238	cerulean blue
-  3  10 167	cobalt blue
-  2   6 111	dark royal blue
-  2  89  15	deep green
-159 131   3	diarrhea
-144 253 169	foam green
- 65 156   3	grassy green
-206 162 253	lilac
-  3   1  45	midnight
- 40   1  55	midnight purple
  96 102   2	mud green
-168 181   4	mustard green
-  3 113 156	ocean blue
-198 156   4	ocre
-250  66  36	orangey red
-244  54   5	orangish red
-208 254 254	pale blue
-238 207 254	palelavender
-254 208 252	pale mauve
-245   5  79	pink red
-143 115   3	poo
- 44 250  31	radioactive green
-139  49   3	rust brown
-252 225 102	sand yellow
-153 204   4	slime green
-252 246 121	straw
-251  41  67	strawberry
-122 151   3	ugly green
- 24   5 219	ultramarine blue
- 42   1  52	very dark purple
-251  95 252	violet pink
-137 162   3	vomit green
-  6 154 243	azure
-171 144   4	baby poo
-160   4 152	barney purple
- 90   6 239	blue purple
- 93   6 233	blue violet
- 11 249 234	bright aqua
-201  94 251	bright lilac
-178 151   5	brown yellow
-190 253 183	celadon
-249 188   8	goldenrod
- 92 169   4	leaf green
-191 172   5	muddy yellow
-172 126   4	mustard brown
-191 144   5	ochre
-249 115   6	orange
-199 253 181	pale green
-252 134 170	pinky
- 96  30 249	purplish blue
-250  42  85	red pink
-  5   4 170	royal blue
-170  39   4	rust red
-  4 116 149	sea blue
-130 202 252	sky
-253 176 192	soft pink
- 12   6 247	strong blue
-  8 148   4	true green
-125 113   3	ugly brown
-251  85 129	warm pink
-123   3  35	wine red
- 32 249 134	winter green
-187 249  15	yellow green
-252 252 129	yellowish tan
 143 152   5	baby poop green
+110 117  14	olive
+168 181   4	mustard green
 182 196   6	baby puke green
 181 195   6	bile
-159  35   5	burnt red
-193 248  10	chartreuse
- 61  28   2	chocolate
-  3   7 100	dark blue
- 56 128   4	dark grass green
-168 137   5	dark mustard
- 55  62   2	dark olive
- 13 117 248	deep sky blue
-200 118   6	dirty orange
-198 248   8	greeny yellow
-133  14   4	indian red
-  4 130  67	jungle green
-126 251 179	light blue green
-250  95 247	light magenta
- 11 247 125	minty green
-100  84   3	olive brown
-103 122   4	olive green
-177 252 153	pale light green
-253 193 197	palerose
-176   5  75	purplish red
-248  72  28	red dish orange
-161  57   5	russet
-123  88   4	poop brown
- 30 248 118	spearmint
-  6 194 172	turquoise
-  6 177 196	turquoise blue
-207 253 188	very pale green
-251 221 126	wheat
-250 238 102	yellowish
-203 157   6	yellow ochre
-146  43   5	brown red
-172  79   6	cinnamon
- 52  28   2	dark brown
- 60  77   3	dark olive green
- 84  78   3	green brown
-181 206   8	green yellow
-143 153 251	periwinkle blue
-177 209 252	powder blue
- 10 221   8	vibrant green
-213 171   9	burnt yellow
-  4  92  90	dark turquoise
- 88 188   8	frog green
-214 180 252	light violet
-  4  46  96	marine
-136 104   6	muddy brown
-  4   3  72	night blue
-203 248  95	pear
-192 250 139	pistachio
-148 119   6	puke brown
-154 174   7	puke green
-196  85   8	rust orange
-205  89   9	rusty orange
-169 249 113	spring green
-193  74   9	brick orange
-  5 105 107	dark aqua
-157   7  89	dark fuchsia
-213 182  10	dark yellow
-205 197  10	dirty yellow
-166 251 178	light mint green
-178 251 165	light pastel green
-193 198 252	light periwinkle
-251 238 172	light tan
-210 189  10	mustard yellow
-194 183   9	olive yellow
-165 251 213	pale turquoise
-241  12  69	pinkish red
-110  16   5	reddy brown
-128 249 173	seafoam
-122 249 171	seafoam green
-244  50  12	vermillion
- 81  10 201	violet blue
-  4  74   5	bottle green
-175 111   9	caramel
-222  12  98	cerise
-106 121 247	cornflower
-237  13 217	fuchsia
-219 180  12	gold
- 77 164   9	lawn green
-154 247 100	light grass green
- 99 247 180	light greenish blue
-247 213  96	light mustard
-167  94   9	rawumber
-130   7  71	red purple
-168  60   9	rust
- 12 220 115	tealish green
-105  96   6	greeny brown
-217  79 245	heliotrope
-139 136 248	lavender blue
-152 239 249	robins egg blue
-246 104 142	rosy pink
-242 171  21	squash
-154  14 234	violet
-199 193  12	vomit yellow
-  8 120 127	deep aqua
-195 251 244	duck egg blue
- 12 181 119	green teal
-165  90 244	lighter purple
-191 119 246	light purple
-179 111 246	light urple
-244 208  84	maize
-191 155  12	ocher
-241 243  63	off yellow
-206 174 250	pale violet
- 78   5  80	plum purple
-145   9  81	red dish purple
-247 135 154	rose pink
-  6  46   3	very dark green
-246 206 252	very light purple
-191 241  40	yellowy green
-  5  72  13	british racing green
-  5  73   7	dark green
-  5  71  42	evergreen
- 63 155  11	grass green
-123 200 246	light blue
-146  10  78	mulberry
-239  29 231	pink purple
-194 190  14	puke yellow
+117 128   0	poop green
 172 187  13	snot
-117   8  81	velvet
- 47 239  16	vivid green
- 14 135 204	water blue
-174 139  12	yellowy brown
-173 144  13	baby poop brown
- 10 136 138	dark cyan
-240 131  58	dusty orange
- 67   5  65	eggplant purple
-243  97 150	medium pink
-102  26 238	purply blue
-175  47  13	rusty red
-189 248 163	tea green
-239  64  38	tomato
- 19 234 201	aqua
- 18 225 147	aqua green
-202 155 247	baby purple
-106 110   9	brownish green
- 73   6  72	deep violet
- 11 139 135	greenish blue
-239 180  53	macaroni and cheese
- 97  64 239	purpleish blue
-127  43  10	red dish brown
- 12  23 147	royal
- 10  67 122	twilight blue
- 29  93 236	azul
-176  78  15	burntsienna
-160  69  14	burntumber
-181 148  16	dark gold
-240 148  77	faded orange
-  6  71  12	forest green
- 21  68   6	forrest green
-156 239  67	kiwi
-152 246 176	light seagreen
-126 244 204	light turquoise
-111 108  10	browny green
- 16 122 176	nice blue
-153  15  75	berry
- 15 155 142	blue green
- 16 166 116	bluish green
- 53   6  62	dark purple
-123 242 218	tiffany blue
- 19 187 175	topaz
-176 221  22	yellowish green
- 31   9  84	dark indigo
-238 220  91	dull yellow
- 11  85   9	forest
-213  23  78	lipstick
-142 171  18	pea green
-171  18  57	rouge
-241 218 122	sandy
- 10  95  56	spruce
- 46 232 187	aqua marine
-221 214  24	piss yellow
-240 117 230	purply pink
-188 245 166	washed out green
- 61   7  52	aubergine
-242 158 142	blush
- 21 176  26	green
-160 191  22	gross green
-108 122  14	murky green
-110 117  14	olive
- 95  52 231	purpley blue
- 24 209 123	seaweed
-112  59 231	bluish purple
- 17 135  93	dark sea green
- 11  64   8	hunter green
- 53  83  10	navy green
-208 228  41	sickly yellow
-162 164  21	vomit
- 58 229 127	weird green
-104  50 227	burple
- 58  24 177	indigo blue
-142 229  63	kiwi green
-148 166  23	pea soup green
- 10  72  30	pine green
-100 136 234	soft blue
- 68 142 228	dark sky blue
- 56   8  53	eggplant
- 94 220  31	green apple
-165  82 230	lightish purple
-230 242 162	light khaki
-127  81  18	medium brown
-136 151  23	baby poop green
-112 108  17	brown green
-215  37 222	purple pink
- 92 139  21	sap green
-172  29 184	barney
- 21  80 132	light navy
-115  92  18	mud
- 96  70  15	mud brown
- 93  33 208	purple blue
-139  46  22	red brown
-148 178  28	sickly green
- 97 222  42	toxic green
-135  86 228	purpley
- 33 195 111	algae green
- 34  66 199	blue blue
-203 119  35	brownish orange
- 32 192 115	dark mint green
- 31 181 122	dark seafoam
-105  97  18	greenish brown
-142 118  24	hazel
-199 159 239	lavender
-164 191  32	pea
- 88  15  65	plum
-169  86  30	sienna
-118 205  38	apple green
- 31 167 116	jade
-223  78 200	purpleish pink
- 97 225  96	lightish green
-126  30 156	purple
- 33  56 171	sapphire
- 36 188 168	tealish
-135 169  34	avocado green
- 75  97  19	camouflage green
-218  70 125	darkish pink
-216 134  59	dull orange
-143 174  34	icky green
- 42 126  25	tree green
- 75  87 219	warm blue
-182  99  37	copper
-222 126  93	dark peach
- 30 145 103	viridian
- 30  72 143	cobalt
-117  25 115	darkish purple
- 93  20  81	grape purple
-217  84  77	pale red
-219  88  86	pastel red
-143 140 231	perrywinkle
-231 142 165	pig pink
-226 202 118	sand
- 41 118 187	bluish
-160  54  35	brick
-158  54  35	brownish red
-105 216  79	fresh green
- 39 106 179	mid blue
-214  72 215	pinkish purple
- 81 112 215	cornflower blue
-188 236 172	light sage
- 37 163 111	teal green
- 75  93  22	army green
- 44 111 187	medium blue
-127  78  30	milk chocolate
-157 185  44	sick green
- 43 177 121	blue y green
-211  73  78	faded red
- 43 175 106	jade green
-144 228 193	light teal
- 85  57 204	blurple
- 92 172  45	grass
- 50 191 132	greenish teal
-155 229 170	hospital green
-110 203  60	apple
- 38  83 141	dusk blue
-215 103 173	pale magenta
- 51 184 100	cool green
-207  82  78	dark coral
-203  65 107	dark pink
-203 104  67	terracota
-201 100  59	terracotta
-230 218 166	beige
-221 133 215	lavender pink
- 99 139  39	mossy green
-200  60 185	purpley pink
-152  94  43	sepia
-144 177  52	avocado
- 83  60 198	blue with a hint of purple
-102  95 209	dark periwinkle
-109  90 207	light indigo
-212 106 126	pinkish
- 55 120 191	windows blue
- 98  65 199	blue y purple
-172 116  52	leather
-201  76 190	pinky purple
-206  93 174	purplish pink
-199  71 103	deep rose
-113 170  52	leaf
-217 155 130	pinkish tan
-196  66  64	red dish
-207  98 117	rose
- 53 173 107	seaweed green
-149  46 143	warm purple
- 31  99  87	dark green blue
-200  90  83	dark salmon
-183 225 161	light grey green
-209 178 111	tan
- 40 124  55	darkish green
-204 173  96	desert
- 81 183  59	leafy green
-203 165  96	sand brown
-155 181  60	booger
-187  63  63	dull red
-222 157 172	faded pink
- 57 173  72	medium green
-209 118 143	muted pink
-198 159  89	camel
-178 113  61	clay brown
- 72 192 114	dark mint
- 33  71  97	dark slate blue
 201 209 121	greenish beige
- 46  90 136	light navy blue
-177 210 123	pale olive green
-120 209 182	seafoam blue
- 62 175 118	dark seafoam green
-102 126  44	dirty green
-213 134 157	dull pink
- 98  88 196	iris
-112 178  63	nasty green
-152  63 178	purply
- 49 102 138	ugly blue
-211 182 131	very light brown
-189 108  72	adobe
-213 138 148	dusty pink
-207 175 123	fawn
- 60 115 168	flat blue
-205 117 132	ugly pink
- 82 101  37	camo green
- 66 179 149	greeny blue
- 59 113 159	muted blue
-196 166  97	sandy brown
-204 122 139	dusky pink
-185  72  78	dusty red
-162 101  62	earth
- 73 132 184	cool blue
- 67 107 173	french blue
- 64 163 104	greenish
-188 203 122	greenish tan
-168  65  91	light burgundy
-183 144 212	pale purple
-201 174 116	sandstone
- 60 153 146	sea
-155  95 192	amethyst
- 31  59  77	dark blue grey
-181  72  93	dark rose
- 63 130 157	dirty blue
-202 123 128	dirty pink
-183 201 226	light blue grey
-166 200 117	light moss green
-164 190  92	light olive green
-101 139  56	moss green
- 61 153 115	ocean green
-200 117 196	orchid
-117 184  79	turtle green
-164  66 160	ugly purple
- 59  91 146	denim blue
-185 204 129	pale olive
-182 106  80	clay
-175 136  74	dark tan
- 59  99 140	denim
-158  67 162	medium purple
-199 121 134	old pink
-130 203 178	pale teal
- 70  65 150	blue berry
-114 134  57	khaki green
-172 191 105	light olive
- 80 167  71	mid green
-101 116  50	muddy green
-200 127 137	old rose
 111 118  50	olivedrab
-111 194 118	soft green
-199 172 125	toupe
-131 101  57	dirt brown
-101 140 187	faded blue
-157 188 212	light grey blue
-105 131  57	swamp
- 41  70  91	dark grey blue
-141  94 183	deep lavender
-192 115 122	dusty rose
-162  72  87	light maroon
-171 126  76	tan brown
-169 190 112	tan green
-194 126 121	brownish pink
-166 129  76	coffee
-150 110 189	deep lilac
-186 104 115	dusky rose
-173 129  80	light brown
- 43  93  52	pine
- 73 117 156	dull blue
- 99 169  80	fern
-168 125 194	wisteria
- 84 172 104	algae
- 86 174  87	dark pastel green
- 71  95 148	dusky blue
- 84 141  68	fern green
-105 157  76	flat green
-108  52  97	grape
-200 141 148	greyish pink
- 86 132 174	off blue
-119 171  86	asparagus
- 99 179 101	boring green
-135  95  66	cocoa
- 90 134 173	dusty blue
-177 114  97	pinkish brown
-165 126  82	puce
-126  64 113	bruise
-138 110  69	dirt
-137  69 133	light eggplant
-102 124  62	military green
-107 163  83	off green
-253 253 254	pale grey
- 78 116 150	cadet blue
-130 131  68	drab
-157 118  81	mocha
- 95 160  82	muted green
-166 111 181	soft purple
- 80 123 156	stormy blue
-172 147  98	dark beige
-168 143  89	dark sand
-178 153 110	dust
- 76 144 133	dusty teal
-  7  13  13	almostblack
-116 149  81	drab green
-195 144 155	grey pink
-170 166  98	khaki
-177 145 110	pale brown
+111 124   0	poop green
+208 228  41	sickly yellow
+ 55  62   2	dark olive
+136 151  23	baby poop green
+154 174   7	puke green
+148 166  23	pea soup green
+181 206   8	green yellow
+116 133   0	swamp green
+108 122  14	murky green
+148 172   2	barf green
+230 242 162	light khaki
+137 162   3	vomit green
+103 122   4	olive green
+156 187   4	bright olive
+150 180   3	booger green
+164 191  32	pea
+160 191  22	gross green
+188 203 122	greenish tan
+157 193   0	snot green
+142 171  18	pea green
+205 253   2	greenish yellow
+207 255   4	neon yellow
+122 151   3	ugly green
+157 185  44	sick green
+148 178  28	sickly green
+208 254  29	lime yellow
+114 143   2	dark yellow green
+198 248   8	greeny yellow
+155 181  60	booger
+172 191 105	light olive
+143 174  34	icky green
+176 221  22	yellowish green
+101 116  50	muddy green
+ 60  77   3	dark olive green
+193 248  10	chartreuse
 127 143  78	camo
- 27  36  49	dark
-155 143  85	dark khaki
-135 110  75	dull brown
-123 178 116	faded green
-143 182 123	lichen
- 79 145  83	light forest green
-157  87 131	light plum
- 79 115 142	metallic blue
-190 174 138	putty
-185 162 129	taupe
-101 171 124	tea
-156 109  87	brownish
-118  66  78	brownish purple
-135  76  98	dark mauve
-116 166  98	dull green
-194 146 161	light mauve
-103  58  63	purple brown
-152  86 141	purpleish
-136 179 120	sage green
- 78  81 139	twilight
-174 113 129	mauve
+191 241  40	yellowy green
+135 169  34	avocado green
+185 204 129	pale olive
+ 75  93  22	army green
+153 204   4	slime green
+114 134  57	khaki green
+144 177  52	avocado
+187 249  15	yellow green
+164 190  92	light olive green
+169 190 112	tan green
+132 183   1	dark lime
+ 75  97  19	camouflage green
+102 126  44	dirty green
+203 248  95	pear
+191 254  40	lemon lime
+ 82 101  37	camo green
+173 248   2	lemon green
+126 189   1	dark lime green
+168 255   4	electriclime
+105 131  57	swamp
+102 124  62	military green
+177 210 123	pale olive green
+157 255   0	bright yellow green
+204 253 127	light yellow green
+ 92 139  21	sap green
+ 99 139  39	mossy green
+166 200 117	light moss green
+ 53  83  10	navy green
+170 255  50	lime
+143 254   9	acid green
+190 253 115	pale lime
+185 255 102	light lime green
+101 139  56	moss green
+ 92 169   4	leaf green
+196 254 130	light pea green
+137 254   5	lime green
+135 253   5	bright lime
+156 239  67	kiwi
+113 170  52	leaf
+ 92 178   0	kermit green
+116 149  81	drab green
+177 255 101	pale lime green
+194 255 137	light yellowish green
+118 205  38	apple green
+192 250 139	pistachio
+142 229  63	kiwi green
 118 153  88	moss
-186 158 136	mushroom
+174 253 108	light lime
+ 88 188   8	frog green
+174 255 110	keylime
+ 77 164   9	lawn green
+112 178  63	nasty green
+193 253 149	celery
+ 56 128   4	dark grass green
+169 249 113	spring green
+ 65 156   3	grassy green
+119 171  86	asparagus
+101 254   8	bright lime green
+ 92 172  45	grass
+154 247 100	light grass green
+117 184  79	turtle green
+ 63 155  11	grass green
+105 157  76	flat green
+110 203  60	apple
+183 225 161	light grey green
 135 174 115	sage
-148  86 140	purplish
- 90 125 154	steel blue
- 95 158 143	dull teal
- 78  84 129	dusk
- 94 129 157	greyish blue
- 91 124 153	slate blue
-156 109 165	dark lilac
-127 104  78	dark taupe
-118 169 115	dusty green
- 94 155 138	grey teal
-107  66  71	purplish brown
-133 163 178	blue grey
-115  74 101	dirty purple
-200 172 169	pinkish grey
- 89 133  86	dark sage
-127 112  83	grey brown
-122 106  79	greyish brown
-137 160 176	blue y grey
-137  91 123	dusky purple
-133 103 152	dark lavender
-132  89 126	dull purple
-172 134 168	dustylavender
-130 166 125	greyish green
-113 159 145	greyish teal
-164 132 172	heather
-128  91 135	muted purple
-173 165 135	stone
-175 168 139	bland
-134 119  95	brownish grey
-130  95 135	dusty purple
-145 110 153	faded purple
-150 174 141	greenish grey
-126 160 122	greeny grey
-100 125 142	grey blue
-153 117 112	red dish grey
- 81 101 114	slate
-101 141 109	slate green
-134 161 125	grey green
-141 132 104	brown grey
-116 139 151	bluish grey
-119 146 111	green grey
-115 133 149	steel
-136 113 145	greyish purple
-130 109 140	grey purple
-107 124 133	battleship grey
- 83  98 103	gun metal
-111 130 138	steel grey
-165 163 145	cement
-168 164 149	greyish
-122 104 127	purplish grey
- 89 101 109	slate grey
-149 163 166	cool grey
-134 111 133	purple grey
-148 126 148	purpley grey
-216 220 214	light grey
-151 138 132	warm grey
- 60  65  66	charcoal grey
- 52  56  55	charcoal
-197 201 199	silver
-146 149 145	grey
- 54  55  55	dark grey
+143 182 123	lichen
+ 94 220  31	green apple
 125 127 124	medium grey
+216 220 214	light grey
+189 248 163	tea green
+ 97 222  42	toxic green
+200 255 176	light light green
+209 255 189	very light green
+107 163  83	off green
+207 253 188	very pale green
+188 245 166	washed out green
+150 174 141	greenish grey
+136 179 120	sage green
+116 166  98	dull green
+134 161 125	grey green
+188 236 172	light sage
+199 253 181	pale green
+146 149 145	grey
+177 252 153	pale light green
+ 21  68   6	forrest green
+119 146 111	green grey
+ 84 141  68	fern green
+ 99 169  80	fern
+176 255 157	pastel green
+105 216  79	fresh green
+ 64 253  20	poison green
+ 81 183  59	leafy green
+ 42 126  25	tree green
+ 95 160  82	muted green
+178 251 165	light pastel green
+ 47 239  16	vivid green
+130 166 125	greyish green
+117 253  99	lighter green
+123 178 116	faded green
+140 253 126	easter green
+126 160 122	greeny grey
+190 253 183	celadon
+ 80 167  71	mid green
+ 27 252   6	highlighter green
+ 33 252  13	electric green
+  6  46   3	very dark green
+ 89 133  86	dark sage
+ 44 250  31	radioactive green
+118 169 115	dusty green
+ 11  64   8	hunter green
+ 10 255   2	fluro green
+  8 148   4	true green
+ 11  85   9	forest
+  1  70   0	racing green
+ 10 221   8	vibrant green
+ 97 225  96	lightish green
+  8 255   8	fluorescent green
+ 12 255  12	neon green
+ 86 174  87	dark pastel green
+  4  74   5	bottle green
+ 37 255  41	hot green
+  1 255   7	bright green
+ 99 179 101	boring green
+  5  73   7	dark green
+ 21 176  26	green
+ 78 253  84	light neon green
+118 255 123	light green
+ 83 254  92	light bright green
+ 79 145  83	light forest green
+182 255 187	light mint
+111 194 118	soft green
+  0  45   4	dark forest green
+  6  71  12	forest green
+  5  72  13	british racing green
+ 57 173  72	medium green
+166 251 178	light mint green
+143 255 159	mint green
+  2  89  15	deep green
+140 255 158	baby green
+167 255 181	light seafoam green
+ 40 124  55	darkish green
+159 254 176	mint
+ 43  93  52	pine
+ 45 254  84	bright light green
+  2 143  30	emerald green
+101 141 109	slate green
+155 229 170	hospital green
+ 84 172 104	algae
+144 253 169	foam green
+152 246 176	light seagreen
+  2 171  46	kelly green
+  1 149  41	irish green
+ 10  72  30	pine green
+101 171 124	tea
+160 254 191	light seafoam
+ 72 192 114	dark mint
+ 51 184 100	cool green
+118 253 168	light bluish green
+128 249 173	seafoam
+  0 147  55	kelley green
+122 249 171	seafoam green
+  2 193  77	shamrock green
+ 58 229 127	weird green
+ 30 248 118	spearmint
+ 64 163 104	greenish
+  1 180  76	shamrock
+126 251 179	light blue green
+ 53 173 107	seaweed green
+  1 160  73	emerald
+ 86 252 162	light green blue
+ 83 252 161	sea green
+ 32 249 134	winter green
+ 43 175 106	jade green
+ 33 195 111	algae green
+ 11 247 125	minty green
+ 12 220 115	tealish green
+ 62 175 118	dark seafoam green
+197 201 199	silver
+  4 130  67	jungle green
+ 32 192 115	dark mint green
+ 24 209 123	seaweed
+ 10  95  56	spruce
+ 99 247 180	light greenish blue
+  4 244 137	turquoise green
+165 251 213	pale turquoise
+  5  71  42	evergreen
+ 50 191 132	greenish teal
+ 43 177 121	blue y green
+144 228 193	light teal
+123 253 199	light aquamarine
+ 61 153 115	ocean green
+ 37 163 111	teal green
+ 31 181 122	dark seafoam
+ 18 225 147	aqua green
+ 31 167 116	jade
+ 12 181 119	green teal
+ 30 145 103	viridian
+  5 255 166	bright seagreen
+ 17 135  93	dark sea green
+130 203 178	pale teal
+126 244 204	light turquoise
+ 42 254 183	greenish cyan
+ 16 166 116	bluish green
+140 255 219	light aqua
+113 159 145	greyish teal
+120 209 182	seafoam blue
+  0 251 176	greenish turquoise
+184 255 235	pale aqua
+ 94 155 138	grey teal
+  1 192 141	green blue
+ 66 179 149	greeny blue
+ 52  56  55	charcoal
+ 46 232 187	aqua marine
+ 95 158 143	dull teal
+  1 249 198	bright teal
+123 242 218	tiffany blue
+ 31  99  87	dark green blue
+ 76 144 133	dusty teal
+ 19 234 201	aqua
+196 255 247	eggshell blue
+ 36 188 168	tealish
+195 251 244	duck egg blue
+214 255 250	ice
+  6 194 172	turquoise
+  0  82  73	dark blue green
+ 15 155 142	blue green
+  2 147 134	teal
+202 255 251	light light blue
+ 60 153 146	sea
+ 19 187 175	topaz
+183 255 250	pale cyan
+ 11 249 234	bright aqua
+172 255 252	light cyan
+ 11 139 135	greenish blue
+215 255 254	ice blue
+214 255 254	very pale blue
+  4  92  90	dark turquoise
+ 15 254 249	bright turquoise
+  1 115 113	dark aquamarine
+ 54  55  55	dark grey
+  7  13  13	almostblack
+208 254 254	pale blue
+  0 255 255	cyan
+212 255 255	really light blue
+213 255 255	very light blue
+ 65 253 254	bright cyan
+  1 115 116	deep turquoise
+  1  77  78	dark teal
+ 10 136 138	dark cyan
+  5 105 107	dark aqua
+ 38 247 253	bright light blue
+198 252 255	light sky blue
+  0  85  90	deep teal
+  8 120 127	deep aqua
+  2 216 233	aqua blue
+  6 177 196	turquoise blue
+152 239 249	robins egg blue
+  0  95 106	petrol
+109 237 253	robins egg
+138 241 254	robinegg blue
+189 246 254	pale sky blue
+  1 136 159	teal blue
+  4 217 255	neon blue
+  1 123 146	ocean
+ 60  65  66	charcoal grey
+149 163 166	cool grey
+  2 204 254	bright sky blue
+  4 116 149	sea blue
+ 83  98 103	gun metal
+  3 113 156	ocean blue
+ 63 130 157	dirty blue
+111 130 138	steel grey
+  1 103 149	peacock blue
+133 163 178	blue grey
+ 16 122 176	nice blue
+116 139 151	bluish grey
+107 124 133	battleship grey
+  1  84 130	deep sea blue
+ 14 135 204	water blue
+  4 133 209	cerulean
+123 200 246	light blue
+  6 154 243	azure
+ 31  59  77	dark blue grey
+ 81 101 114	slate
+ 89 101 109	slate grey
+ 49 102 138	ugly blue
+100 125 142	grey blue
+ 33  71  97	dark slate blue
+130 202 252	sky
+137 160 176	blue y grey
+ 41  70  91	dark grey blue
+  0  69 119	prussian blue
+ 79 115 142	metallic blue
+ 80 123 156	stormy blue
+157 188 212	light grey blue
+ 94 129 157	greyish blue
+ 90 125 154	steel blue
+ 59 113 159	muted blue
+ 91 124 153	slate blue
+ 73 132 184	cool blue
+ 21  80 132	light navy
+ 90 134 173	dusty blue
+ 73 117 156	dull blue
+115 133 149	steel
+ 78 116 150	cadet blue
+ 41 118 187	bluish
+  1  56 106	marine blue
+ 86 132 174	off blue
+117 187 253	sky blue
+ 60 115 168	flat blue
+ 10  67 122	twilight blue
+  1  65 130	darkish blue
+ 59  99 140	denim
+162 207 254	baby blue
+ 46  90 136	light navy blue
+ 39 106 179	mid blue
+ 55 120 191	windows blue
+ 44 111 187	medium blue
+ 68 142 228	dark sky blue
+  4  46  96	marine
+101 140 187	faded blue
+  5 110 238	cerulean blue
+ 13 117 248	deep sky blue
+ 38  83 141	dusk blue
+177 209 252	powder blue
+183 201 226	light blue grey
+ 27  36  49	dark
+  1 101 252	bright blue
+138 184 254	carolina blue
+ 36 122 253	clear blue
+ 67 107 173	french blue
+ 30  72 143	cobalt
+ 59  91 146	denim blue
+ 62 130 252	dodger blue
+  1  21  62	navy
+ 61 122 253	lightish blue
+162 191 254	pastel blue
+ 71  95 148	dusky blue
+ 29  93 236	azul
+  6  82 255	electric blue
+  3  67 223	blue
+100 136 234	soft blue
+  0  17  70	navy blue
+ 81 112 215	cornflower blue
+  3  57 248	vibrant blue
+ 34  66 199	blue blue
+ 33  56 171	sapphire
+ 78  84 129	dusk
+ 21  46 255	vivid blue
+106 121 247	cornflower
+  2  27 249	rich blue
+143 153 251	periwinkle blue
+193 198 252	light periwinkle
+ 75  87 219	warm blue
+ 12  23 147	royal
+  0   4  53	dark navy
+  1  15 204	true blue
+ 78  81 139	twilight
+  0   2  46	dark navy blue
+  3  10 167	cobalt blue
+  3   7 100	dark blue
+  2   6 111	dark royal blue
+  0   1  51	very dark blue
+  2   3 226	pure blue
+253 253 254	pale grey
+  5   4 170	royal blue
+  4   3  72	night blue
+  8   4 249	primary blue
+  4   2 115	deep blue
+ 12   6 247	strong blue
+139 136 248	lavender blue
+143 140 231	perrywinkle
+  2   0  53	midnight blue
+  3   1  45	midnight
+ 58  46 254	light royal blue
+ 70  65 150	blue berry
+102  95 209	dark periwinkle
+ 24   5 219	ultramarine blue
+ 98  88 196	iris
+142 130 254	periwinkle
+109  90 207	light indigo
+ 83  60 198	blue with a hint of purple
+ 32   0 177	ultramarine
+ 97  64 239	purpleish blue
+ 85  57 204	blurple
+ 58  24 177	indigo blue
+ 95  52 231	purpley blue
+ 98  65 199	blue y purple
+ 31   9  84	dark indigo
+ 96  30 249	purplish blue
+104  50 227	burple
+112  59 231	bluish purple
+ 93  33 208	purple blue
+135  86 228	purpley
+102  26 238	purply blue
+ 90   6 239	blue purple
+ 81  10 201	violet blue
+ 93   6 233	blue violet
+206 174 250	pale violet
+ 56   2 130	indigo
+202 160 255	pastel purple
+223 197 254	light lavender
+214 180 252	light violet
+228 203 255	pale lilac
+206 162 253	lilac
+196 142 253	liliac
+165  90 244	lighter purple
+199 159 239	lavender
+179 111 246	light urple
+150 110 189	deep lilac
+202 155 247	baby purple
+141  94 183	deep lavender
+192 113 254	easter purple
+165  82 230	lightish purple
+191 119 246	light purple
+183 144 212	pale purple
+153   0 250	vivid purple
+133 103 152	dark lavender
+170  35 255	electric purple
+155  95 192	amethyst
+168 125 194	wisteria
+154  14 234	violet
+199  96 255	bright lavender
+238 207 254	palelavender
+173  10 253	bright violet
+237 200 255	light lilac
+130 109 140	grey purple
+201  94 251	bright lilac
+ 75   0 110	royal purple
+136 113 145	greyish purple
+188  19 254	neon purple
+ 40   1  55	midnight purple
+190   3 253	bright purple
+239 192 254	light lavendar
+126  30 156	purple
+152  63 178	purply
+173   3 222	vibrant purple
+122 104 127	purplish grey
+166 111 181	soft purple
+164 132 172	heather
+ 42   1  52	very dark purple
+145 110 153	faded purple
+ 52   1  63	dark violet
+203   0 245	hot purple
+217  79 245	heliotrope
+156 109 165	dark lilac
+ 53   6  62	dark purple
+128  91 135	muted purple
+ 54   1  63	deep purple
+246 206 252	very light purple
+130  95 135	dusty purple
+172  29 184	barney
+158  67 162	medium purple
+215  37 222	purple pink
+ 78   5  80	plum purple
+214  72 215	pinkish purple
+251  95 252	violet pink
+148 126 148	purpley grey
+ 73   6  72	deep violet
+250  95 247	light magenta
+117  25 115	darkish purple
+ 67   5  65	eggplant purple
+239  29 231	pink purple
+164  66 160	ugly purple
+134 111 133	purple grey
+254 208 252	pale mauve
+200 117 196	orchid
+160   4 152	barney purple
+149  46 143	warm purple
+137  69 133	light eggplant
+ 56   8  53	eggplant
+221 133 215	lavender pink
+240 117 230	purply pink
+201  76 190	pinky purple
+237  13 217	fuchsia
+255   8 232	bright magenta
+172 134 168	dustylavender
+200  60 185	purpley pink
+148  86 140	purplish
+132  89 126	dull purple
+255  99 233	candy pink
+223  78 200	purpleish pink
+ 93  20  81	grape purple
+152  86 141	purpleish
+ 61   7  52	aubergine
+245   4 201	hotmagenta
+108  52  97	grape
+126  64 113	bruise
+114   0  88	rich purple
+206  93 174	purplish pink
+137  91 123	dusky purple
+254   1 177	bright pink
+ 63   1  44	dark plum
+ 88  15  65	plum
+117   8  81	velvet
+115  74 101	dirty purple
+158   1 104	red violet
+254   2 162	shocking pink
+157  87 131	light plum
+215 103 173	pale magenta
+194   0 120	magenta
+254   1 154	neon pink
+150   0  86	dark magenta
+160   2  92	deep magenta
+255   4 144	electric pink
+255   2 141	hot pink
+157   7  89	dark fuchsia
+145   9  81	red dish purple
+255   7 137	strong pink
+130   7  71	red purple
+254  70 165	barbie pink
+165   0  85	violet red
+146  10  78	mulberry
+255 129 192	pink
+255 108 181	bubblegum
+115   0  57	merlot
+128   1  63	wine
+203   1  98	deep pink
+217   1 102	dark hot pink
+255 105 175	bubblegum pink
+153   1  71	purple red
+153  15  75	berry
+176   1  73	raspberry
+222  12  98	cerise
+176   5  75	purplish red
+255 178 208	powder pink
+135  76  98	dark mauve
+218  70 125	darkish pink
+140   0  52	red wine
+158   0  58	cranberry
+243  97 150	medium pink
+ 97   0  35	burgundy
+123   0  44	bordeaux
+202   1  71	ruby
+101   0  33	maroon
+255 183 206	baby pink
+194 146 161	light mauve
+255 127 167	carnation pink
+190   1  60	rose red
+245   5  79	pink red
+252 134 170	pinky
+203  65 107	dark pink
+255 209 223	light pink
+213 134 157	dull pink
+213  23  78	lipstick
+255 186 205	pastel pink
+209 118 143	muted pink
+255 207 220	pale pink
+246 104 142	rosy pink
+123   3  35	wine red
+251  85 129	warm pink
+174 113 129	mauve
+231 142 165	pig pink
+171  18  57	rouge
+168  65  91	light burgundy
+199  71 103	deep rose
+254 134 164	rosa
+241  12  69	pinkish red
+207   2  52	cherry
+192   2  47	lipstick red
+118  66  78	brownish purple
+222 157 172	faded pink
+104   0  24	claret
+195 144 155	grey pink
+253 176 192	soft pink
+204 122 139	dusky pink
+250  42  85	red pink
+255   7  58	neon red
+181  72  93	dark rose
+254  44  84	red dish pink
+212 106 126	pinkish
+207  98 117	rose
+205 117 132	ugly pink
+247 135 154	rose pink
+162  72  87	light maroon
+199 121 134	old pink
+253 121 143	carnation
+247   2  42	cherry red
+252  38  71	pinky red
+200 127 137	old rose
+186 104 115	dusky rose
+213 138 148	dusty pink
+ 60   0   8	dark maroon
+254  47  74	lightish red
+157   2  22	carmine
+190   1  25	scarlet
+251  41  67	strawberry
+107  66  71	purplish brown
+200 141 148	greyish pink
+103  58  63	purple brown
+140   0  15	crimson
+253  70  89	watermelon
+255 197 203	light rose
+192 115 122	dusty rose
+254 130 140	blush pink
+253 193 197	palerose
+202 123 128	dirty pink
+185  72  78	dusty red
+255   0  13	bright red
+211  73  78	faded red
+169   3   8	darkish red
+255  71  76	light red
+152   0   2	blood red
+255  97  99	coral pink
+119   0   1	blood
+254   0   2	fire engine red
+254 123 124	salmon pink
 255 255 255	white
