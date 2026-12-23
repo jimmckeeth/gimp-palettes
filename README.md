@@ -1,4 +1,4 @@
-A collection of RGB color palettes for use in [GIMP][] (but also [Aseprite][], [Drawpile][], [Inkscape][], [Krita][], [MyPaint][] or any other tool).
+A collection of RGB color palettes for use in [GIMP][] (but also [Aseprite][], [Drawpile][], [Inkscape][], [Krita][], [MyPaint][] or any other tool). Web interface also provides `.ase` (Affinity & Adobe), `.aseprite` (Aseprite), and `.txt` (Paint.net) formats.
 
 You can [preview all these palettes directly in the browser][preview].
 
@@ -242,11 +242,15 @@ Default palettes (not included in this collection):
 
 Other related/similar pages and projects:
 
-* <https://colorbrewer2.org/>
-* <https://lospec.com/palette-list>
-* <https://github.com/paulwratt/programmers-palettes>
-* <https://github.com/fundevogel/we-love-colors> and <https://codeberg.org/Fundevogel/farben>
-* <https://github.com/picorana/Pantone_finder> and <https://picorana.github.io/Pantone_finder/>
+* [ColorBrew2](https://colorbrewer2.org/) Color advice for cartography by Cynthia Brewer, Mark Harrower and The Pennsylvania State University [[source](https://github.com/axismaps/colorbrewer/)].
+* [Lospec Palette List](https://lospec.com/palette-list) is a database of palettes for pixel art.
+* [Palettes for Programmers](https://paulwratt.github.io/programmers-palettes/programmers-palettes.html): names, decimal, hex, palettes, html, printf, C/C++ array, xterm, fbterm, framebuffer 
+[[source](https://github.com/paulwratt/programmers-palettes)]
+* **Farbean** [GitHub](https://github.com/fundevogel/we-love-colors) / [Codeberg](https://codeberg.org/Fundevogel/farben): PANTONE®, RAL®, Dulux®, Copic®, NCS®, HKS® and Prismacolor® color palettes for Scribus, GIMP, AutoCAD, Inkscape, Krita & LibreOffice.
+* [Pantone Finder](https://picorana.github.io/Pantone_finder/) A tool for browsing the Pantone color collection. [[source](https://github.com/picorana/Pantone_finder)]
+* [Colorizer](https://colorizer.org/) Color picker, calculator and generator with high precision and contrast test. Converts also RGB, HEX, HSL, HSV/HSB, CMYK and CIE-LAB colors and lots of other formats.
+* [Sasha Maps](https://sashamaps.net/resources/20-colors/) 20 distinct colors for map design.
+* [Medialab's 'i want hue'](https://medialab.github.io/iwanthue/) Colors for data scientists. Generate and refine palettes of optimally distinct colors. [[source](https://github.com/medialab/iwanthue)]
 
 ## Project structure
 
