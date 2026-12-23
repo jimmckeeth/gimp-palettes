@@ -2,9 +2,10 @@ GIMP Palette
 Name: NCS Colour System
 Columns: 0
 # Universal Standard for Colour Communication
-# https://ncscolour.com/
-# 1,969 colours with NCS colour notation
+# 1,969 colours with Natural Colour System® notation
 # https://ncscolour.com/pages/the-system
+# Natural Colour System® and related trademarks are the property of
+# NCS Colour AB (https://ncscolour.com)
 247 247 247	0300-N
 242 242 242	0500-N
 245 251 255	0502-B
