@@ -1,8 +1,8 @@
 GIMP Palette
 Name: Windows MFC Color Dialog (hexagonal adaptation)
 Columns: 26
-# http://www.functionx.com/visualc/controls/dlgmfccolor.htm
-# http://imgur.com/GY2K7WB
+# https://www.functionx.com/visualc/controls/dlgmfccolor.htm
+# https://imgur.com/GY2K7WB
 # Found on Clickteam Fusion and on several Windows tools.
 212 208 200	Empty
 212 208 200	Empty

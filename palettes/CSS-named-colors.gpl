@@ -1,7 +1,7 @@
 GIMP Palette
 Name: CSS Color Module Level 4 named colors
 Columns: 16
-# http://dev.w3.org/csswg/css-color/#named-colors
+# https://drafts.csswg.org/css-color/#named-colors
 240 248 255	aliceblue
 250 235 215	antiquewhite
   0 255 255	aqua

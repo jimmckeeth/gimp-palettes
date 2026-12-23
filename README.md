@@ -6,21 +6,21 @@ You can [preview all these palettes directly in the browser][preview].
 
 ## Sources
 
-Sources for palettes in this collection:
+Sources for palettes in this collection. Links marked as *(dead)* no longer work, but are kept as a record of the source. You may find a copy of them in the [Wayback Machine](https://web.archive.org/).
 
 * 3DTin
     * <http://www.3dtin.com/>
 * Adobe SketchBook (Android app)
     * <https://play.google.com/store/apps/details?id=com.adsk.sketchbook>
 * Android
-    * <https://developer.android.com/design/style/color.html>
+    * <https://developer.android.com/design/style/color.html> (dead)
     * <https://bugs.launchpad.net/inkscape/+bug/602698>
 * AndroidArts.com 16 colors by Arne Niklas Jansson
     * <https://androidarts.com/palette/16pal.htm>
 * Apple Stickies
     * <https://support.apple.com/guide/stickies/welcome/mac>
 * Bamboo Paper (Android app by Wacom)
-    * <https://play.google.com/store/apps/details?id=com.wacom.bamboopapertab>
+    * <https://play.google.com/store/apps/details?id=com.wacom.bamboopapertab> (dead)
 * Breeze (KDE Usability, Human Interface Guidelines)
     * <https://techbase.kde.org/Projects/Usability/HIG/Color>
     * <https://techbase.kde.org/Projects/Usability/HIG/MockupToolkit>
@@ -34,12 +34,12 @@ Sources for palettes in this collection:
     * <https://copic.de/copic-classic-farb/bestellraster>
     * <https://copic.de/copic-sketch-farb/bestellraster>
 * Crayola
-    * <https://www.deviantart.com/rosros-3/art/Crayola-368592163>
+    * <https://www.deviantart.com/rosros-3/art/Crayola-368592163> (dead)
     * [List of Crayola crayon colors](https://en.wikipedia.org/wiki/List_of_Crayola_crayon_colors)
     * [History of Crayola crayons](https://en.wikipedia.org/wiki/History_of_Crayola_crayons)
 * CSS
-    * <http://dev.w3.org/csswg/css-color/#named-colors>
-    * <https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#Color_keywords>
+    * <https://drafts.csswg.org/css-color/#named-colors>
+    * <https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/named-color>
 * DawnBringer's 16 Color Palette:
     * <https://www.pixeljoint.com/forum/forum_posts.asp?TID=12795>
     * <http://goto.glocalnet.net/richard_fhager/db16_v1_analyze.png>
@@ -51,7 +51,7 @@ Sources for palettes in this collection:
 * Dotpict
     * <http://dotpicko.net/>
     * <https://play.google.com/store/apps/details?id=net.dotpicko.dotpict>
-    * <https://itunes.apple.com/app/dottopikuto!-kantandotto-huiapuri/id995653343>
+    * <https://apps.apple.com/us/app/dotpict/id995653343>
 * [Drawception](https://drawception.com/)
     * <https://drawception.com/store/>
     * <https://drawception.com/sandbox/>
@@ -63,15 +63,15 @@ Sources for palettes in this collection:
 * DrawNote: Drawing Notepad Memo (by DragonNest)
     * <https://play.google.com/store/apps/details?id=com.dragonnest.drawnote>
 * Draw Something (by OMGPOP)
-    * For Android: [free version](https://play.google.com/store/apps/details?id=com.omgpop.dstfree) and [paid version](https://play.google.com/store/apps/details?id=com.omgpop.dstpaid)
-    * For iOS: [free version](https://itunes.apple.com/us/app/draw-something-free/id488628250) and [paid version](https://itunes.apple.com/us/app/draw-something-by-omgpop/id488627858)
+    * For Android: [free version](https://play.google.com/store/apps/details?id=com.omgpop.dstfree) (dead) and [paid version](https://play.google.com/store/apps/details?id=com.omgpop.dstpaid) (dead)
+    * For iOS: [free version](https://itunes.apple.com/us/app/draw-something-free/id488628250) (dead) and [paid version](https://itunes.apple.com/us/app/draw-something-by-omgpop/id488627858) (dead)
 * Dulux
     * <https://colour.dulux.ca/all-colors>
 * FP sDraw (by Fsoft Production)
     * <https://play.google.com/store/apps/details?id=com.fsoft.FP_sDraw>
     * <https://play.google.com/store/apps/details?id=com.fsoft.FP_sDraw_paid>
 * GNOME (formerly Ximian)
-    * <https://developer.gnome.org/hig-book/stable/design-color.html.en#Palette>
+    * <https://developer.gnome.org/hig-book/stable/design-color.html.en#Palette> (dead)
     * [It also suggests using Tango palette](https://wiki.gnome.org/Design/HIG/IconsAndArtwork#Palette)
     * Also distributed in [Agave](http://home.gna.org/colorscheme/)
 * Google Drive and Gmail
@@ -80,7 +80,7 @@ Sources for palettes in this collection:
     * <https://mail.google.com/>
     * <https://support.google.com/mail/answer/80637>
 * Google Hangouts
-    * <https://www.yahoo.com/tech/you-can-now-draw-messages-for-your-friends-in-google-88695389164.html>
+    * <https://tech.yahoo.com/general/article/you-can-now-draw-messages-for-your-friends-in-google-88695389164.html>
 * Google Keep
     * <https://keep.google.com/>
 * Grafxkid’s palettes
@@ -99,16 +99,16 @@ Sources for palettes in this collection:
     * [List of videogame consoles palettes](https://en.wikipedia.org/wiki/List_of_videogame_consoles_palettes)
     * <https://segaretro.org/Palette>
     * <https://www.pepto.de/projects/colorvic/>
-    * <http://web.archive.org/web/20161207160515/https://developer.pebble.com/guides/app-resources/images/#color-palettes>
-    * <http://web.archive.org/web/20161207155315/https://developer.pebble.com/guides/tools-and-resources/color-picker/>
+    * <https://web.archive.org/web/20161207160515/https://developer.pebble.com/guides/app-resources/images/#color-palettes>
+    * <https://web.archive.org/web/20161207155315/https://developer.pebble.com/guides/tools-and-resources/color-picker/>
     * <https://github.com/pebble/clay/blob/1bf6db08092ab464974d1762a953ea7cbd24efb8/src/scripts/components/color.js>
     * <https://pixeltao.ca/post/152163410138/the-infamous-nes-palette>
 * HKS
     * <https://www.kern.de/hks-farbtabelle>
 * INKredible
     * <https://www.writeon.cool/inkredible/>
-    * <https://play.google.com/store/apps/details?id=com.viettran.INKredible>
-    * <https://itunes.apple.com/us/app/inkredible/id712303681>
+    * <https://play.google.com/store/apps/details?id=com.viettran.INKredible> (dead)
+    * <https://itunes.apple.com/us/app/inkredible/id712303681> (dead)
 * Java JColorChooser
     * <https://docs.oracle.com/javase/tutorial/uiswing/components/colorchooser.html>
 * KDE Oxygen
@@ -120,14 +120,14 @@ Sources for palettes in this collection:
     * <https://github.com/Inventium/latexcolor.com>
     * <https://www.ctan.org/tex-archive/macros/latex/contrib/latexcolors>
 * Material Design
-    * <https://dylmye.me/material-design-colours/>
+    * <https://dylmye.me/material-design-colours/> (dead)
     * Originally from [Google Material Design Spec](https://web.archive.org/web/20180324170758/https://material.io/guidelines/style/color.html#color-color-palette)
 * Microsoft OneNote
     * <https://onedrive.live.com/>
 * Mindly
     * <https://www.mindlyapp.com/>
-    * <https://play.google.com/store/apps/details?id=com.dripgrind.mindly>
-    * <https://itunes.apple.com/us/app/mindly/id771221376>
+    * <https://play.google.com/store/apps/details?id=com.dripgrind.mindly> (dead)
+    * <https://itunes.apple.com/us/app/mindly/id771221376> (dead)
 * MindMup
     * <https://www.mindmup.com/>
 * Minecraft
@@ -135,7 +135,7 @@ Sources for palettes in this collection:
 * NCS
     * <https://www.e-paint.co.uk/NCS-2050-index-colour-chart.asp>
 * OnePlus Gallery
-    * <https://play.google.com/store/apps/details?id=com.oneplus.gallery>
+    * <https://play.google.com/store/apps/details?id=com.oneplus.gallery> (dead)
 * Pantone
     * <https://www.numerosamente.it/pantone-list/fashion-and-interior-designers>
     * <https://www.numerosamente.it/pantone-list/graphic-designers>
@@ -165,12 +165,12 @@ Sources for palettes in this collection:
 * Realtimeboard
     * <https://realtimeboard.com/>
 * RHLPixels
-    * <https://www.deviantart.com/rhlpixels/gallery/53233358/palettes-and-tutorials>
+    * <https://www.deviantart.com/rhlpixels/gallery/53233358/palettes-and-tutorials> (dead)
 * Sasha Trubetskoy's 20 Colors
-    * <https://sashamaps.net/docs/resources/20-colors/>
+    * <https://sashamaps.net/resources/20-colors/>
 * Skedio
-    * <http://skedio.shturmsoft.com/>
-    * <https://play.google.com/store/apps/details?id=com.shturmsoft.skedio>
+    * <http://skedio.shturmsoft.com/> (dead)
+    * <https://play.google.com/store/apps/details?id=com.shturmsoft.skedio> (dead)
 * Sketch Toy
     * <https://sketchtoy.com/>
 * Snapchat
@@ -179,8 +179,8 @@ Sources for palettes in this collection:
     * <https://www.symphonical.com/>
 * SVG-Edit
     * 12 equally-distributed hues, with additional lighter and darker variants, plus 5 shades of gray.
-    * <https://svg-edit.googlecode.com/svn/trunk/editor/svg-editor.html>
-    * <https://svg-edit.googlecode.com>
+    * <https://svg-edit.googlecode.com/svn/trunk/editor/svg-editor.html> (dead)
+    * <https://github.com/SVG-Edit/svgedit>
 * Tailwind CSS
     * The default color palette bundled with Tailwind CSS v4, converted from the OKLCH values defined in the source.
     * <https://tailwindcss.com/docs/colors>
@@ -218,11 +218,11 @@ Other palettes (not included in this collection):
 
 * Base16 palettes
     * <https://github.com/dydx/base16-gimp-palette>
-    * <https://tinted-theming.github.io/base16-gallery/>
+    * <https://tinted-theming.github.io/tinted-gallery/>
 * <https://gist.github.com/dimaursu/9921467>
 * <https://www.deviantart.com/nevit/art/Gimp-Palettes-82563425>
-* <http://tango.freedesktop.org/Tango_Icon_Theme_Guidelines#Color_Palette> [at Wayback Machine](http://web.archive.org/web/20190204184652/tango.freedesktop.org/Tango_Icon_Theme_Guidelines/#Color_Palette)
-* <http://colorpalettes.ravetracer.de/> [at Wayback Machine](http://web.archive.org/web/20181105164601/http://colorpalettes.ravetracer.de/) or <https://github.com/Ravetracer/colorpalettes/tree/master/temp_pals>
+* <http://tango.freedesktop.org/Tango_Icon_Theme_Guidelines#Color_Palette> [at Wayback Machine](https://web.archive.org/web/20190204184652/tango.freedesktop.org/Tango_Icon_Theme_Guidelines/#Color_Palette)
+* <http://colorpalettes.ravetracer.de/> [at Wayback Machine](https://web.archive.org/web/20181105164601/http://colorpalettes.ravetracer.de/) or <https://github.com/Ravetracer/colorpalettes/tree/master/temp_pals> (dead)
 * <https://heracleum.org/dc/follow/palette-browser>
 * <https://drawaria.online/palettes/>
 * <https://pteromys.melonisland.net/munsell/>
@@ -233,7 +233,7 @@ Default palettes (not included in this collection):
 
 * Aseprite: <https://github.com/aseprite/aseprite/tree/main/data/palettes> and <https://github.com/aseprite/aseprite/tree/main/data/extensions>
 * Drawpile: <https://github.com/drawpile/Drawpile/tree/main/src/desktop/assets/palettes>
-* GIMP: <https://git.gnome.org/browse/gimp/tree/data/palettes>
+* GIMP: <https://gitlab.gnome.org/GNOME/gimp/-/tree/master/data/palettes>
 * Inkscape: <https://gitlab.com/inkscape/inkscape/-/tree/master/share/palettes>
 * Krita/Calligra: <https://invent.kde.org/graphics/krita/-/tree/master/krita/data/palettes>
 * MyPaint: <https://github.com/mypaint/mypaint/tree/master/palettes>
@@ -338,5 +338,5 @@ The parts added in this fork are under the MIT License, but **the upstream repos
 [gimp]: https://www.gimp.org/
 [inkscape]: https://inkscape.org/
 [krita]: https://krita.org/
-[mypaint]: https://mypaint.app/
+[mypaint]: https://www.mypaint.app/
 [preview]: https://jimmckeeth.github.io/gimp-palettes/

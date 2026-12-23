@@ -75,8 +75,12 @@ it also corrects the spacing, and adds the `Columns:` line if it is missing.
 
 Looks for dead links in the documentation and in the comments of the palettes,
 and suggests archived copies. Many sites refuse robots, so those that give
-other errors are listed separately, to be checked by hand. The
+other errors are listed separately, to be checked by hand. So are plain
+`http:` links, on networks that only allow `https:`. The
 [`links.yml`](.github/workflows/links.yml) workflow runs it once a month.
+
+If a dead link has no replacement, add ` (dead)` after it, and the script will skip
+it from then on. The address still tells where the palette came from.
 
 ```sh
 ./check_links.py

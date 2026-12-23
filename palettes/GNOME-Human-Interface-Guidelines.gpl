@@ -1,7 +1,7 @@
 GIMP Palette
 Name: GNOME Human Interface Guidelines
 Columns: 4
-# https://developer.gnome.org/hig-book/stable/design-color.html.en#Palette
+# https://developer.gnome.org/hig-book/stable/design-color.html.en#Palette (dead)
 234 232 227	Basic 3D hilight
 186 181 171	Basic 3D medium
 128 125 116	Basic 3D dark

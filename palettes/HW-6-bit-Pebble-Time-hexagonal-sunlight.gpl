@@ -2,11 +2,11 @@ GIMP Palette
 Name: HW 6-bit RGB sunlight (Pebble Time color picker from developer site)
 Columns: 20
 # https://developer.rebble.io/developer.pebble.com/guides/tools-and-resources/color-picker/index.html
-# http://web.archive.org/web/20161207155315/https://developer.pebble.com/guides/tools-and-resources/color-picker/
-# http://web.archive.org/web/20161207160755/https://developer.pebble.com/assets/js/tools/color-dict.js
-# https://developer.rebble.io/developer.pebble.com/assets/js/tools/color-dict.js
-# http://web.archive.org/web/20161207160755/https://developer.pebble.com/assets/js/tools/color-mapping-sunlight.js
-# https://developer.rebble.io/developer.pebble.com/assets/js/tools/color-mapping-sunlight.js
+# https://web.archive.org/web/20161207155315/https://developer.pebble.com/guides/tools-and-resources/color-picker/
+# https://web.archive.org/web/20161207160755/https://developer.pebble.com/assets/js/tools/color-dict.js
+# https://developer.rebble.io/developer.pebble.com/assets/js/tools/color-dict.js (dead)
+# https://web.archive.org/web/20161207160755/https://developer.pebble.com/assets/js/tools/color-mapping-sunlight.js
+# https://developer.rebble.io/developer.pebble.com/assets/js/tools/color-mapping-sunlight.js (dead)
 244 244 244	Untitled
 244 244 244	Untitled
 244 244 244	Untitled

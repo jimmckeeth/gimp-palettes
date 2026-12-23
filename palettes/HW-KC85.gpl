@@ -3,7 +3,7 @@ Name: HW Kleincomputer KC 85
 Columns: 8
 # https://de.wikipedia.org/wiki/Kleincomputer_KC_85/2-4
 # https://en.wikipedia.org/wiki/Robotron_KC_85
-# http://www.robotrontechnik.de/html/forum/thwb/showtopic.php?threadid=1430
+# https://www.robotrontechnik.de/html/forum/thwb/showtopic.php?threadid=1430
   0   0   0	FG black
   0   0 255	FG blue
 255   0   0	FG red

@@ -1,7 +1,7 @@
 GIMP Palette
 Name: Boomwhacker chromatic scale
 Columns: 12
-# https://github.com/musescore/MuseScore/blob/master/share/plugins/colornotes/colornotes.qml
+# https://github.com/musescore/MuseScore/blob/3.x/share/plugins/colornotes.qml
 # https://en.wikipedia.org/wiki/Boomwhacker
 # https://en.wikipedia.org/wiki/Solf%C3%A8ge#Rainbow_colours_assigned_by_Isaac_Newton
 # https://commons.wikimedia.org/wiki/Category:Boomwhackers

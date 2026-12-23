@@ -11,6 +11,7 @@ import re
 import socket
 import ssl
 import sys
+import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
@@ -20,7 +21,7 @@ from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parent
 USER_AGENT = 'Mozilla/5.0 (compatible; link-checker)'
-IGNORED_HOSTS = {'localhost', 'YOUR-NAME.github.io'}
+IGNORED = re.compile(r'https?://(localhost\b|YOUR-NAME\.|github\.com/YOUR-NAME/)')
 GONE = {404, 410}
 
 
@@ -30,7 +31,13 @@ def find_links(text):
     ['https://a.org/x_(y)', 'http://b.org/c', 'http://d.org']
     >>> find_links('(at https://a.org) `https://b.org`')
     ['https://a.org', 'https://b.org']
+
+    Known dead links are marked, and not checked again:
+
+    >>> find_links('<https://a.org> (dead)\\n[b](https://b.org) (dead), https://c.org')
+    ['https://c.org']
     '''
+    text = re.sub(r'https?://[^\s<>]+[>)]? \(dead\)', '', text)
     links = []
     for link in re.findall(r'https?://[^\s<>\[\]"`]+', text):
         link = link.rstrip('.,;:')
@@ -74,17 +81,37 @@ def check(url, timeout):
     return problem
 
 
-def archived_copy(url, timeout):
-    if urlsplit(url).netloc == 'web.archive.org':
-        return None
-    try:
-        with urllib.request.urlopen(
-                'https://archive.org/wayback/available?url=' + quote(url, safe=''),
-                timeout=timeout) as response:
-            snapshot = json.load(response)['archived_snapshots'].get('closest')
-    except Exception:
-        return None
-    return snapshot and re.sub('^http:', 'https:', snapshot['url'])
+def check_with_https(url, timeout, http_works):
+    '''Like check(), but tells when a http: link could be https: instead.'''
+    if not url.startswith('http:'):
+        return check(url, timeout)
+    secure = 'https:' + url[5:]
+    status, detail = check(secure, timeout)
+    if status == 'ok':
+        return 'ok', detail or 'also works as ' + secure
+    if not http_works:
+        return 'unsure', 'plain http: cannot be tested from this network'
+    return check(url, timeout)
+
+
+def archived_copies(urls, timeout):
+    '''Asks one by one, because the Wayback Machine blocks who is in a hurry.'''
+    copies = {}
+    for url in urls:
+        if urlsplit(url).netloc == 'web.archive.org':
+            continue
+        try:
+            with urllib.request.urlopen(
+                    'https://archive.org/wayback/available?url=' + quote(url, safe=''),
+                    timeout=timeout) as response:
+                snapshot = json.load(response)['archived_snapshots'].get('closest')
+        except Exception as e:
+            print('Stopped looking for archived copies: {0}'.format(e), file=sys.stderr)
+            break
+        if snapshot:
+            copies[url] = re.sub('^http:', 'https:', snapshot['url'])
+        time.sleep(1)
+    return copies
 
 
 def main():
@@ -92,6 +119,8 @@ def main():
     parser.add_argument('--timeout', type=float, default=15, help='In seconds')
     parser.add_argument('--host', action='append',
                         help='Only check the links to this host (can be repeated)')
+    parser.add_argument('--no-archive', action='store_true',
+                        help="Don't look for archived copies")
     parser.add_argument('-t', '--test', action='store_true',
                         help='Run the self-test (doctest) of this script')
     options = parser.parse_args()
@@ -102,24 +131,23 @@ def main():
     links = defaultdict(set)
     for path in [*ROOT.glob('*.md'), *(ROOT / 'palettes').glob('*.gpl')]:
         for link in find_links(path.read_text(encoding='utf-8')):
-            host = urlsplit(link).hostname
-            if host and not {host, urlsplit(link).netloc} & IGNORED_HOSTS \
-                    and (not options.host or host in options.host):
+            if not IGNORED.match(link) and (
+                    not options.host or urlsplit(link).hostname in options.host):
                 links[link].add(path.name)
     urls = sorted(links)
 
+    http_works = check('http://example.com/', options.timeout)[0] == 'ok'
     with ThreadPoolExecutor(24) as pool:
-        results = dict(zip(urls, pool.map(lambda u: check(u, options.timeout), urls)))
-        broken = [u for u in urls if results[u][0] != 'ok']
-        copies = dict(zip(broken, pool.map(
-            lambda u: archived_copy(u, options.timeout), broken)))
+        results = dict(zip(urls, pool.map(
+            lambda u: check_with_https(u, options.timeout, http_works), urls)))
 
     dead = [u for u in urls if results[u][0] == 'dead']
     unsure = [u for u in urls if results[u][0] == 'unsure']
     moved = [u for u in urls if results[u][0] == 'ok' and results[u][1]]
-    print('# Links\n\n{0} links: {1} dead, {2} to check by hand, {3} redirected.'.format(
+    copies = {} if options.no_archive else archived_copies(dead, options.timeout)
+    print('# Links\n\n{0} links: {1} dead, {2} to check by hand, {3} to update.'.format(
         len(urls), len(dead), len(unsure), len(moved)))
-    for title, group in [('Dead', dead), ('To check by hand', unsure), ('Redirected', moved)]:
+    for title, group in [('Dead', dead), ('To check by hand', unsure), ('To update', moved)]:
         if group:
             print('\n## {0}\n'.format(title))
         for url in group:

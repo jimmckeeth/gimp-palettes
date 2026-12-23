@@ -3,13 +3,13 @@ Name: HW 6-bit RGB sunlight (Pebble Time)
 Columns: 16
 # https://en.wikipedia.org/wiki/List_of_monochrome_and_RGB_palettes#6-bit_RGB
 # https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter#Color_palette
-# http://segaretro.org/Palette
-# http://web.archive.org/web/20161207160515/https://developer.pebble.com/guides/app-resources/images/#color-palettes
+# https://segaretro.org/Palette
+# https://web.archive.org/web/20161207160515/https://developer.pebble.com/guides/app-resources/images/#color-palettes
 # https://developer.rebble.io/developer.pebble.com/guides/app-resources/images/index.html#color-palettes
-# http://web.archive.org/web/20161207160755/https://developer.pebble.com/assets/js/tools/color-dict.js
-# https://developer.rebble.io/developer.pebble.com/assets/js/tools/color-dict.js
-# http://web.archive.org/web/20161207160755/https://developer.pebble.com/assets/js/tools/color-mapping-sunlight.js
-# https://developer.rebble.io/developer.pebble.com/assets/js/tools/color-mapping-sunlight.js
+# https://web.archive.org/web/20161207160755/https://developer.pebble.com/assets/js/tools/color-dict.js
+# https://developer.rebble.io/developer.pebble.com/assets/js/tools/color-dict.js (dead)
+# https://web.archive.org/web/20161207160755/https://developer.pebble.com/assets/js/tools/color-mapping-sunlight.js
+# https://developer.rebble.io/developer.pebble.com/assets/js/tools/color-mapping-sunlight.js (dead)
   0   0   0	Black
   0  30  65	Oxford Blue
   0  67 135	Duke Blue
