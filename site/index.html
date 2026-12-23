@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIMP palettes</title>
+<meta name="description" content="{{total}} color palettes to preview and download, for GIMP, Aseprite, Krita, Inkscape, MyPaint and Drawpile.">
+<link rel="canonical" href="{{site_url}}">
+<meta property="og:title" content="GIMP palettes">
+<meta property="og:description" content="{{total}} color palettes to preview and download, for GIMP, Aseprite, Krita, Inkscape, MyPaint and Drawpile.">
+<meta property="og:url" content="{{site_url}}">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2' shape-rendering='crispEdges'%3E%3Cpath fill='%23e6194b' d='M0 0h1v1H0z'/%3E%3Cpath fill='%23ffe119' d='M1 0h1v1H1z'/%3E%3Cpath fill='%234363d8' d='M0 1h1v1H0z'/%3E%3Cpath fill='%233cb44b' d='M1 1h1v1H1z'/%3E%3C/svg%3E">
+<script>
+// Runs before the first paint, so that a saved theme doesn't flash.
+document.documentElement.classList.add('js');
+try {
+    const theme = localStorage.getItem('theme');
+    if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+} catch (e) { /* Storage is blocked: follow the system. */ }
+</script>
+<link rel="stylesheet" href="vendor/pico.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<!-- Shapes from https://github.com/tholman/github-corners (MIT, Tim Holman) -->
+<a class="corner" href="{{repo_url}}" aria-label="View source on GitHub">
+<canvas width="40" height="40" aria-hidden="true"></canvas>
+<svg viewBox="0 0 250 250" aria-hidden="true">
+<path class="octo-arm" d="M128 109c-15-9-9-19-9-19 3-7 2-11 2-11-1-7 3-2 3-2 4 5 2 11 2 11-3 10 5 15 9 16"/>
+<path d="M115 115s4 2 5 0l14-14c3-2 6-3 8-3-8-11-15-24 2-41 5-5 10-7 16-7 1-2 3-7 12-11 0 0 5 3 7 16 4 2 8 5 12 9s7 8 9 12c14 3 17 7 17 7-4 8-9 11-11 11 0 6-2 11-7 16-16 16-30 10-41 2 0 3-1 7-5 11l-12 11c-1 1 1 5 1 5z"/>
+</svg>
+</a>
+
+<header class="site-header">
+<h1>GIMP palettes</h1>
+<p>{{total}} color palettes to preview and download, for GIMP, Aseprite, Krita, Inkscape, MyPaint, Drawpile and anything else that reads <code>.gpl</code> files.</p>
+<div class="actions">
+<a role="button" href="gimp-palettes.zip" download>Download all {{total}} (.zip)</a>
+<fieldset class="segmented needs-js" id="theme">
+<legend>Background</legend>
+<label><input type="radio" name="theme" value="auto" checked><span>Auto</span></label>
+<label><input type="radio" name="theme" value="light"><span>Light</span></label>
+<label><input type="radio" name="theme" value="dark"><span>Dark</span></label>
+</fieldset>
+</div>
+<details>
+<summary>How do I install a palette?</summary>
+<p>Put the <code>.gpl</code> file in your application's palettes folder, then restart it or refresh its palette list.</p>
+<ul>
+<li><strong>GIMP:</strong> the folders are listed in Edit → Preferences → Folders → Palettes.</li>
+<li><strong>Inkscape:</strong> the folder is shown in Edit → Preferences → System, as “User palettes”.</li>
+<li><strong>Others:</strong> look for “import palette” or “load palette” in the palette panel.</li>
+</ul>
+</details>
+</header>
+
+<div class="layout">
+
+<nav class="categories needs-js" aria-label="Categories">
+<ul>
+<li><a href="./" data-category="">All palettes <small>{{total}}</small></a></li>
+{{categories}}
+</ul>
+</nav>
+
+<main>
+<form class="filters needs-js" id="filters" role="search">
+<label class="search">Search
+<input type="search" name="q" placeholder="Name, description or source" autocomplete="off"></label>
+<label>Size
+<select name="size">
+<option value="">Any size</option>
+<option value="1-8">Up to 8 colors</option>
+<option value="9-16">9 to 16</option>
+<option value="17-32">17 to 32</option>
+<option value="33-64">33 to 64</option>
+<option value="65-256">65 to 256</option>
+<option value="257-">More than 256</option>
+</select></label>
+<label>Sort by
+<select name="sort">
+<option value="">Category</option>
+<option value="name">Name</option>
+<option value="fewest">Fewest colors</option>
+<option value="most">Most colors</option>
+<option value="dark">Darkest first</option>
+<option value="light">Lightest first</option>
+<option value="vivid">Most vivid</option>
+<option value="muted">Most muted</option>
+</select></label>
+<label class="check"><input type="checkbox" name="named" value="1"> Named colors only</label>
+</form>
+<div class="results needs-js">
+<p id="count" role="status"></p>
+<button type="button" class="quiet" id="reset" hidden>Clear filters</button>
+<button type="button" class="quiet" id="copy-view">Copy link to this view</button>
+</div>
+
+<div class="grid-cards" id="cards">
+{{cards}}
+</div>
+<p id="no-results" hidden>No palettes match. Try a shorter search, or clear the filters.</p>
+</main>
+</div>
+
+<footer class="site-footer">
+<p>Missing one? <a href="{{repo_url}}#contributing">Add a palette</a>. Sources are credited in the <a href="{{repo_url}}#sources">README</a>. Collection started by <a href="https://github.com/denilsonsa/gimp-palettes">Denilson Sá Maia</a>.</p>
+</footer>
+
+<div id="tip" hidden aria-hidden="true"><i></i><span></span></div>
+<div class="toast" role="status"></div>
+
+<dialog id="zoom" aria-labelledby="zoom-name">
+<article>
+<header>
+<div class="title">
+<h2 id="zoom-name" tabindex="-1" autofocus></h2>
+<p id="zoom-meta"></p>
+</div>
+<div class="step">
+<button type="button" class="quiet" id="previous" aria-label="Previous palette">←</button>
+<button type="button" class="quiet" id="next" aria-label="Next palette">→</button>
+<button type="button" class="quiet" id="close">Close</button>
+</div>
+</header>
+<div class="actions">
+<a role="button" id="zoom-download" download>Download .gpl</a>
+<button type="button" class="quiet" id="copy-palette">Copy link</button>
+<a class="quiet" role="button" id="zoom-source">View on GitHub</a>
+</div>
+<div class="zoom-body">
+<section class="colors" aria-label="Colors">
+<div class="color-tools">
+<label class="search">Find a color
+<input type="search" id="find" placeholder="Name, hex or RGB" autocomplete="off"></label>
+<fieldset class="segmented" id="view">
+<legend>Show as</legend>
+<label><input type="radio" name="view" value="swatches" checked><span>Swatches</span></label>
+<label><input type="radio" name="view" value="list"><span>List</span></label>
+</fieldset>
+</div>
+<div class="scroller"><div id="swatches"></div></div>
+</section>
+<section class="inspector" aria-label="Selected color">
+<div id="chosen"></div>
+<h3 id="chosen-name"></h3>
+<dl id="formats"></dl>
+<label>Clicking a color copies
+<select id="format"></select></label>
+</section>
+</div>
+<div id="comments"></div>
+<div class="toast" role="status"></div>
+</article>
+</dialog>
+
+</body>
+</html>

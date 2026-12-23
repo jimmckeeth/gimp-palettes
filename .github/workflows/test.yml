@@ -2,13 +2,17 @@ name: test
 
 on:
   push:
-    paths:
-      - 'gpl_to_html.py'
+  pull_request:
+
+permissions:
+  contents: read
 
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-
+      - uses: actions/checkout@v7
       - run: ./gpl_to_html.py --test
+      - run: ./build_site.py --test
+      # Also fails if any palette can't be parsed.
+      - run: ./build_site.py --output public

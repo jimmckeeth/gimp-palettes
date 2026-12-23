@@ -1,0 +1,52 @@
+[
+  {
+    "id": "hardware",
+    "name": "Hardware & consoles",
+    "match": ["HW-*", "ANSI-*"]
+  },
+  {
+    "id": "pixel-art",
+    "name": "Pixel art & games",
+    "match": ["AndroidArts16colors*", "DawnBringer*", "Grafxkid-*", "Minecraft-*", "PICO-8*", "Pixelator*", "RHLPixels_*", "VoxelShop*", "Wad-*", "dotpicko-*"]
+  },
+  {
+    "id": "drawing",
+    "name": "Drawing apps & games",
+    "match": ["3DTin*", "Adobe-SketchBook*", "Bamboo-Paper*", "Doodle-*", "Draw-*", "DrawNote*", "Drawception-*", "FP-sDraw*", "INKredible*", "PENUP-*", "Pug-Pad*", "SVG-Edit*", "Skedio*", "Sketch-Toy*", "We-draw-comics*"]
+  },
+  {
+    "id": "art-supplies",
+    "name": "Crayons, pencils & markers",
+    "match": ["Copic-*", "Crayola-*", "Prismacolor-*"]
+  },
+  {
+    "id": "print-paint",
+    "name": "Print & paint systems",
+    "match": ["Dulux*", "EL-*", "HKS*", "NCS-*", "Pantone*", "RAL*"]
+  },
+  {
+    "id": "data-viz",
+    "name": "Charts & maps",
+    "match": ["ColorBrewer-*", "Sasha-Trubetskoy-*"]
+  },
+  {
+    "id": "design-systems",
+    "name": "Web & design systems",
+    "match": ["Android-*", "Breeze*", "CSS-*", "GNOME-*", "KDE-*", "LaTeX-*", "Tailwind-*", "USWDS-*", "material-design*"]
+  },
+  {
+    "id": "desktop",
+    "name": "Desktop color pickers",
+    "match": ["Java-*", "Windows-*"]
+  },
+  {
+    "id": "productivity",
+    "name": "Notes & office apps",
+    "match": ["Apple-Stickies*", "Draw.io*", "Gmail-*", "Google-*", "Microsoft-OneNote-*", "MindMup*", "Mindly*", "OnePlus-*", "Papyrus*", "Realtimeboard*", "Samsung-*", "Snapchat*", "Symphonical*", "Trello-*", "Write-*"]
+  },
+  {
+    "id": "other",
+    "name": "Everything else",
+    "match": ["*"]
+  }
+]
