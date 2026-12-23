@@ -1,7 +1,7 @@
 GIMP Palette
 Name: HW Commodore 64 (Pepto version)
 Columns: 8
-# http://www.pepto.de/projects/colorvic/
+# https://www.pepto.de/projects/colorvic/
   0   0   0	0 - black
 255 255 255	1 - white
 104  55  43	2 - red

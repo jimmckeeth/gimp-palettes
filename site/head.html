@@ -1,0 +1,65 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{page_url}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{page_url}}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{image_url}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2' shape-rendering='crispEdges'%3E%3Cpath fill='%23e6194b' d='M0 0h1v1H0z'/%3E%3Cpath fill='%23ffe119' d='M1 0h1v1H1z'/%3E%3Cpath fill='%234363d8' d='M0 1h1v1H0z'/%3E%3Cpath fill='%233cb44b' d='M1 1h1v1H1z'/%3E%3C/svg%3E">
+<script>
+// Runs before the first paint, so that a saved theme doesn't flash.
+document.documentElement.classList.add('js');
+
+// The theme is "light", "dark", "custom", or anything else to follow the system.
+// A custom background uses the light or dark theme, whichever is more readable,
+// and derives the other grays from the background.
+function applyTheme(theme, background) {
+    const root = document.documentElement;
+    const names = ['page', 'ink', 'well', 'line', 'edge', 'muted', 'hover'];
+    for (const name of names) root.style.removeProperty('--' + name);
+    delete root.dataset.theme;
+    if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+    if (theme !== 'custom' || !/^#[0-9a-f]{6}$/i.test(background)) return;
+
+    const page = [1, 3, 5].map((at) => parseInt(background.slice(at, at + 2), 16));
+    const luminance = (rgb) => rgb.reduce((sum, value, i) => {
+        const c = value / 255;
+        return sum + [.2126, .7152, .0722][i] * (c <= .04045 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4);
+    }, 0);
+    const contrast = (a, b) => {
+        const [low, high] = [luminance(a), luminance(b)].sort((x, y) => x - y);
+        return (high + .05) / (low + .05);
+    };
+    const mix = (a, b, amount) => a.map((value, i) => Math.round(value + (b[i] - value) * amount));
+    const black = [0, 0, 0];
+    const white = [255, 255, 255];
+    const dark = contrast(page, white) > contrast(page, black);
+    const [ink, opposite] = dark ? [white, black] : [black, white];
+    // Mid-tones have no contrast to spare, so there the wells move away from the text.
+    const well = mix(page, contrast(page, ink) > 7 ? ink : opposite, .08);
+    let muted = ink;
+    for (let amount = .02; amount <= .4; amount += .02) {
+        const next = mix(ink, page, amount);
+        if (Math.min(contrast(next, page), contrast(next, well)) < 4.5) break;
+        muted = next;
+    }
+    // The borders of the controls.
+    let edge = page;
+    for (let amount = .3; contrast(edge, page) < 3; amount += .05) edge = mix(page, ink, amount);
+    const colors = [page, ink, well, mix(page, ink, .2), edge, muted, muted];
+    names.forEach((name, i) => root.style.setProperty('--' + name, `rgb(${colors[i]})`));
+    root.dataset.theme = dark ? 'dark' : 'light';
+}
+try {
+    applyTheme(localStorage.getItem('theme'), localStorage.getItem('background') || '#808080');
+} catch (e) { /* Storage is blocked: follow the system. */ }
+</script>
+<link rel="stylesheet" href="{{root}}vendor/pico.min.css">
+<link rel="stylesheet" href="{{root}}style.css">
+<script src="{{root}}common.js" defer></script>

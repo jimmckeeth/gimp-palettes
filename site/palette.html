@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{head}}
+</head>
+<body class="palette-page">
+
+{{corner}}
+
+<header class="site-header">
+<p class="back"><a href="{{root}}">All palettes</a> / <a href="{{root}}?category={{category_id}}">{{category}}</a></p>
+<h1>{{name}}</h1>
+<p>{{summary}}</p>
+<div class="actions">
+{{downloads}}
+</div>
+<div class="actions">
+{{theme}}
+</div>
+</header>
+
+<main>
+<div class="picture"><img src="{{png}}" width="{{width}}" height="{{height}}" alt="All the colors, in the layout of the palette"></div>
+<p class="actions">
+<a class="quiet needs-js" role="button" href="{{root}}?palette={{slug}}">Explore the colors</a>
+<a class="quiet" role="button" href="{{repo_url}}/blob/HEAD/palettes/{{file}}">View on GitHub</a>
+</p>
+{{comments}}
+<h2>Colors</h2>
+<p class="needs-js">Click a value to copy it.</p>
+<ol class="color-list">
+{{colors}}
+</ol>
+</main>
+
+<footer class="site-footer">
+<p>Licenses vary: <a href="{{repo_url}}/blob/HEAD/LICENSE.md">read this</a> before reusing a palette. Sources are credited in the <a href="{{repo_url}}#sources">README</a>.</p>
+</footer>
+<div class="toast" role="status"></div>
+
+</body>
+</html>

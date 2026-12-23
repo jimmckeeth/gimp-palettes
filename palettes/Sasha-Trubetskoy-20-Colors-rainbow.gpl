@@ -2,7 +2,7 @@ GIMP Palette
 Name: Sasha Trubetskoy's 20 Colors (rainbow order)
 Columns: 10
 # List of 20 Simple, Distinct Colors
-# https://sashamaps.net/docs/resources/20-colors/
+# https://sashamaps.net/resources/20-colors/
 128   0   0	Maroon (99.99% accessibility)
 154  99  36	Brown (99% accessibility)
 128 128   0	Olive (95% accessibility)

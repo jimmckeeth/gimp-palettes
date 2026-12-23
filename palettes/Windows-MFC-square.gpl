@@ -1,8 +1,8 @@
 GIMP Palette
 Name: Windows MFC Color Dialog (square adaptation)
 Columns: 13
-# http://www.functionx.com/visualc/controls/dlgmfccolor.htm
-# http://imgur.com/GY2K7WB
+# https://www.functionx.com/visualc/controls/dlgmfccolor.htm
+# https://imgur.com/GY2K7WB
 # Found on Clickteam Fusion and on several Windows tools.
   0   0 128	Untitled
  18   0 128	Untitled

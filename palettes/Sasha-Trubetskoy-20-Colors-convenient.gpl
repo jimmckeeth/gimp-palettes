@@ -2,7 +2,7 @@ GIMP Palette
 Name: Sasha Trubetskoy's 20 Colors (convenient order)
 Columns: 10
 # List of 20 Simple, Distinct Colors
-# https://sashamaps.net/docs/resources/20-colors/
+# https://sashamaps.net/resources/20-colors/
 230  25  75	1 Red (99% accessibility)
  60 180  75	2 Green (99% accessibility)
 255 225  25	3 Yellow (100% accessibility)

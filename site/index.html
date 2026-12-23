@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{head}}
+<script src="app.js" defer></script>
+</head>
+<body>
+
+{{corner}}
+
+<header class="site-header">
+<h1>GIMP palettes</h1>
+<p>{{total}} color palettes to preview and download, for GIMP, Aseprite, Krita, Inkscape, MyPaint, Drawpile, Adobe and Affinity apps, and paint.net.</p>
+<div class="actions">
+<a role="button" id="download-all" href="gimp-palettes.zip" download>Download all {{total}} (.zip)</a>
+<label class="inline needs-js">Format
+<select id="download-format">
+<option value="gpl">GIMP and most others (.gpl)</option>
+<option value="adobe">Adobe, Affinity (.ase)</option>
+<option value="aseprite">Aseprite (.aseprite)</option>
+<option value="paintnet">paint.net (.txt)</option>
+</select></label>
+{{theme}}
+</div>
+<details>
+<summary>How do I install a palette?</summary>
+<ul>
+<li><strong>GIMP (.gpl):</strong> put the file in one of the folders listed in Edit → Preferences → Folders → Palettes.</li>
+<li><strong>Inkscape (.gpl):</strong> put it in the “User palettes” folder shown in Edit → Preferences → System, then restart.</li>
+<li><strong>Adobe (.ase):</strong> use the menu of the Swatches panel. It is “Import Swatches” in Photoshop, and “Open Swatch Library → Other Library” in Illustrator.</li>
+<li><strong>Affinity (.ase):</strong> use “Import Palette” in the menu of the Swatches panel.</li>
+<li><strong>Aseprite (.aseprite):</strong> use “Load Palette” in the options above the palette. It is also a regular sprite, that you can open. Aseprite reads <code>.gpl</code> files too.</li>
+<li><strong>paint.net (.txt):</strong> put it in Documents → paint.net App Files → Palettes. paint.net only reads 96 colors per file, so longer palettes come as a zip with several files.</li>
+<li><strong>Others:</strong> look for “import palette” or “load palette” in the palette panel. Most can read <code>.gpl</code>.</li>
+</ul>
+</details>
+</header>
+
+<div class="layout">
+
+<nav class="categories needs-js" aria-label="Categories">
+<ul>
+<li><a href="./" data-category="">All palettes <small>{{total}}</small></a></li>
+{{categories}}
+</ul>
+</nav>
+
+<main>
+<search>
+<form class="filters needs-js" id="filters">
+<label class="search">Search
+<input type="search" name="q" placeholder="Name, description or source" autocomplete="off"></label>
+<div class="near">
+<label for="near">Contains a color like</label>
+<div>
+<input type="color" id="near-picker" value="#808080" aria-label="Pick a color">
+<input type="text" id="near" name="near" placeholder="#ff004d or 255, 0, 77" autocomplete="off" spellcheck="false">
+</div>
+</div>
+<label>Size
+<select name="size">
+<option value="">Any size</option>
+<option value="1-8">Up to 8 colors</option>
+<option value="9-16">9 to 16</option>
+<option value="17-32">17 to 32</option>
+<option value="33-64">33 to 64</option>
+<option value="65-256">65 to 256</option>
+<option value="257-">More than 256</option>
+</select></label>
+<label>Sort by
+<select name="sort">
+<option value="">Category</option>
+<option value="closest">Closest color</option>
+<option value="name">Name</option>
+<option value="fewest">Fewest colors</option>
+<option value="most">Most colors</option>
+<option value="dark">Darkest first</option>
+<option value="light">Lightest first</option>
+<option value="vivid">Most vivid</option>
+<option value="muted">Most muted</option>
+</select></label>
+<label class="check"><input type="checkbox" name="named" value="1"> Named colors only</label>
+</form>
+</search>
+<div class="results needs-js">
+<p id="count" role="status"></p>
+<button type="button" class="quiet" id="reset" hidden>Clear filters</button>
+<button type="button" class="quiet" id="copy-view">Copy link to this view</button>
+</div>
+
+<div class="grid-cards" id="cards">
+{{cards}}
+</div>
+<p id="no-results" hidden>No palettes match. Try a shorter search or another color, or clear the filters.</p>
+</main>
+</div>
+
+<footer class="site-footer">
+<p>Missing one? <a href="{{repo_url}}#contributing">Add a palette</a>. Licenses vary: <a href="{{repo_url}}/blob/HEAD/LICENSE.md">read this</a> before reusing one. Sources are credited in the <a href="{{repo_url}}#sources">README</a>. Collection started by <a href="https://github.com/denilsonsa/gimp-palettes">Denilson Sá Maia</a>.</p>
+</footer>
+
+<div id="tip" hidden aria-hidden="true"><i></i><span></span></div>
+<div class="toast" role="status"></div>
+
+<dialog id="zoom" aria-labelledby="zoom-name">
+<article>
+<header>
+<div class="title">
+<h2 id="zoom-name" tabindex="-1" autofocus></h2>
+<p id="zoom-meta"></p>
+</div>
+<div class="step">
+<button type="button" class="quiet" id="previous" aria-label="Previous palette">←</button>
+<button type="button" class="quiet" id="next" aria-label="Next palette">→</button>
+<button type="button" class="quiet" id="close">Close</button>
+</div>
+</header>
+<div class="actions">
+{{downloads}}
+<button type="button" class="quiet" id="copy-palette">Copy link</button>
+<a class="quiet" role="button" id="zoom-page">Open as a page</a>
+</div>
+<div class="zoom-body">
+<section class="colors" aria-label="Colors">
+<div class="color-tools">
+<label class="search">Find a color
+<input type="search" id="find" placeholder="Name, hex or RGB" autocomplete="off"></label>
+<fieldset class="segmented" id="view">
+<legend>Show as</legend>
+<label><input type="radio" name="view" value="swatches" checked><span>Swatches</span></label>
+<label><input type="radio" name="view" value="list"><span>List</span></label>
+</fieldset>
+</div>
+<div class="scroller"><div id="swatches"></div></div>
+</section>
+<section class="inspector" aria-label="Selected color">
+<div id="chosen"></div>
+<h3 id="chosen-name"></h3>
+<dl id="formats"></dl>
+<button type="button" class="quiet" id="find-similar">Find palettes with this color</button>
+<label>Clicking a color copies
+<select id="format"></select></label>
+</section>
+</div>
+<div id="comments"></div>
+<div class="toast" role="status"></div>
+</article>
+</dialog>
+
+</body>
+</html>
