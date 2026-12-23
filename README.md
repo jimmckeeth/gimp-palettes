@@ -248,14 +248,6 @@ Other related/similar pages and projects:
 * <https://github.com/fundevogel/we-love-colors> and <https://codeberg.org/Fundevogel/farben>
 * <https://github.com/picorana/Pantone_finder> and <https://picorana.github.io/Pantone_finder/>
 
-[aseprite]: https://www.aseprite.org/
-[drawpile]: https://drawpile.net/
-[gimp]: https://www.gimp.org/
-[inkscape]: https://inkscape.org/
-[krita]: https://krita.org/
-[mypaint]: https://mypaint.app/
-[preview]: https://denilsonsa.github.io/gimp-palettes/index.html
-
 ## Project structure
 
 This project is supposed to be simple to use. People can download each individual palette directly from GitHub, or download the entire `palettes/` folder and use it on any of the many supported applications.
@@ -302,3 +294,11 @@ How to add a new palette to this project:
 
 * Make the form change the URL, so that permalinks for the current view are possible.
 * Make the form less ugly.
+
+[aseprite]: https://www.aseprite.org/
+[drawpile]: https://drawpile.net/
+[gimp]: https://www.gimp.org/
+[inkscape]: https://inkscape.org/
+[krita]: https://krita.org/
+[mypaint]: https://mypaint.app/
+[preview]: https://jimmckeeth.github.io/gimp-palettes/
