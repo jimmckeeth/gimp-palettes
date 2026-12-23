@@ -6,6 +6,8 @@
     --page: light-dark(#ffffff, #1b1b1b);
     --well: light-dark(#f0f0f0, #262626);
     --line: light-dark(#d6d6d6, #414141);
+    --edge: light-dark(#8a8a8a, #7a7a7a);
+    --hover: light-dark(#444, #cfcfcf);
     --mono: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
 
     --pico-font-size: 100%;
@@ -22,12 +24,12 @@
     --pico-primary-underline: var(--muted);
     --pico-primary-background: var(--ink);
     --pico-primary-border: var(--ink);
-    --pico-primary-hover-background: light-dark(#444, #cfcfcf);
-    --pico-primary-hover-border: light-dark(#444, #cfcfcf);
+    --pico-primary-hover-background: var(--hover);
+    --pico-primary-hover-border: var(--hover);
     --pico-primary-inverse: var(--page);
     --pico-primary-focus: light-dark(#00000055, #ffffff66);
     --pico-form-element-background-color: var(--page);
-    --pico-form-element-border-color: light-dark(#8a8a8a, #7a7a7a);
+    --pico-form-element-border-color: var(--edge);
     --pico-form-element-active-border-color: var(--ink);
     --pico-form-element-focus-color: var(--pico-primary-focus);
     --pico-form-element-placeholder-color: var(--muted);
@@ -63,7 +65,7 @@ button {
 }
 .quiet:is(button, [role="button"]) {
     --pico-background-color: transparent;
-    --pico-border-color: light-dark(#8a8a8a, #7a7a7a);
+    --pico-border-color: var(--edge);
     --pico-color: var(--ink);
     font-weight: 500;
 }
@@ -105,7 +107,7 @@ input[type="checkbox"] { border-radius: 3px !important; }
     width: auto;
     margin: 0;
 }
-.segmented input {
+.segmented input[type="radio"] {
     position: absolute;
     opacity: 0;
     pointer-events: none;
@@ -113,7 +115,7 @@ input[type="checkbox"] { border-radius: 3px !important; }
 .segmented span {
     display: block;
     padding: .45rem .8rem;
-    border: 1px solid light-dark(#8a8a8a, #7a7a7a);
+    border: 1px solid var(--edge);
     margin-left: -1px;
 }
 .segmented label:first-of-type span { border-radius: 4px 0 0 4px; }
@@ -126,6 +128,15 @@ input[type="checkbox"] { border-radius: 3px !important; }
 .segmented input:focus-visible + span {
     outline: 3px solid var(--ink);
     outline-offset: 2px;
+}
+
+#background {
+    flex: none;
+    width: 2.75rem;
+    height: 2.4rem !important;
+    margin-left: .4rem;
+    padding: .25rem;
+    cursor: pointer;
 }
 
 /* GitHub corner. The gradient shows until (or unless) app.js draws. */
@@ -641,6 +652,9 @@ html:not(.js) .layout { grid-template-columns: minmax(0, 1fr); }
     .categories a { white-space: nowrap; }
 }
 @media (max-width: 480px) {
+    #theme { flex-wrap: wrap; }
+    #theme legend { width: 100%; margin-bottom: .3rem; }
+    #theme span { padding-inline: .6rem; }
     .filters label:not(.search, .check) { flex: 1 1 8rem; }
     .filters select { width: 100%; }
     #zoom header { flex-direction: column-reverse; gap: .6rem; }
@@ -690,13 +704,14 @@ html:not(.js) .layout { grid-template-columns: minmax(0, 1fr); }
     margin: 0;
     color: var(--muted);
 }
-.inline select { width: auto; }
+.inline { max-width: 100%; }
+.inline select { width: auto; min-width: 0; }
 .downloads {
     display: flex;
     flex-wrap: wrap;
     gap: .5rem;
 }
-.downloads small { margin-left: .25rem; font-weight: 400; opacity: .8; }
+.downloads small { margin-left: .25rem; font-weight: 400; }
 
 /* Page of a palette */
 .palette-page { max-width: 1100px; }

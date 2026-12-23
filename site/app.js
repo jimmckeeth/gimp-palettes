@@ -3,7 +3,7 @@
 // Everything about the current view lives in the URL, so any view can be
 // linked to: ?category= &q= &size= &sort= &named=1 &palette= &color= &view=
 //   &near= (a color to look for)
-// Personal preferences (theme, copy and download formats) live in localStorage instead.
+// Personal preferences (theme, custom background, copy and download formats) live in localStorage instead.
 
 const params = () => new URLSearchParams(location.search);
 

@@ -33,13 +33,23 @@ async function copy(text, label = text) {
 
 /* ---------- Theme ---------- */
 
-const theme = load('theme');
+// See applyTheme() in head.html, which also runs before the first paint.
+const background = $('#background');
+background.value = load('background') || background.value;
 for (const input of $$('input[name="theme"]')) {
-    input.checked = input.value === (theme || 'auto');
+    input.checked = input.value === (load('theme') || 'auto');
     input.addEventListener('change', () => {
         save('theme', input.value);
-        if (input.value === 'auto') delete document.documentElement.dataset.theme;
-        else document.documentElement.dataset.theme = input.value;
+        applyTheme(input.value, background.value);
+    });
+}
+// Picking a color also switches to it, and previews it while picking.
+for (const type of ['input', 'click']) {
+    background.addEventListener(type, () => {
+        $('input[name="theme"][value="custom"]').checked = true;
+        save('theme', 'custom');
+        save('background', background.value);
+        applyTheme('custom', background.value);
     });
 }
 
