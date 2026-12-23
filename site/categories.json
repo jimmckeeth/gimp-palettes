@@ -22,7 +22,7 @@
   {
     "id": "print-paint",
     "name": "Print & paint systems",
-    "match": ["Dulux*", "EL-*", "HKS*", "NCS-*", "Pantone*", "RAL*"]
+    "match": ["Dulux*", "EL-*", "HKS*", "NCS-*", "Pantone*", "RAL*", "Resene"]
   },
   {
     "id": "data-viz",
