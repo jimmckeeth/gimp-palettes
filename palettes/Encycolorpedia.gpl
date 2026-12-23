@@ -1,8 +1,8 @@
 GIMP Palette
-Name: Encycolorpedia named colors
+Name: Encycolorpedia
 Columns: 0
 # https://encycolorpedia.com/named
-# 1690 colors in hue order
+# 1690 named colors colors in hue order
   0   0   0	Black
  20  20  20	Chinese black
  27  27  27	Eerie black

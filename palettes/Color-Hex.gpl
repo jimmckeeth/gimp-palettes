@@ -1,0 +1,991 @@
+GIMP Palette
+Name: Color-Hex
+Columns: 0
+# https://www.color-hex.com/color-names.html
+# 986 named colors in hue order
+  0   0   0	Black
+  3   3   3	Gray1
+  5   5   5	Gray2
+  8   8   8	Gray3
+ 10  10  10	Gray4
+ 13  13  13	Gray5
+ 15  15  15	Gray6
+ 18  18  18	Gray7
+ 20  20  20	Gray8
+ 23  23  23	Gray9
+ 26  26  26	Gray10
+ 28  28  28	Gray11
+ 31  31  31	Gray12
+ 33  33  33	Gray13
+ 36  36  36	Gray14
+ 38  38  38	Gray15
+ 41  41  41	Gray16
+ 43  43  43	Gray17
+ 46  46  46	Gray18
+ 48  48  48	Gray19
+ 51  51  51	Gray20
+ 54  54  54	Gray21
+ 56  56  56	Gray22
+ 59  59  59	Gray23
+ 61  61  61	Gray24
+ 64  64  64	Gray25
+ 66  66  66	Gray26
+ 69  69  69	Gray27
+ 71  71  71	Gray28
+ 74  74  74	Gray29
+ 77  77  77	Gray30
+ 79  79  79	Gray31
+ 82  82  82	Gray32
+ 84  84  84	Gray33
+ 87  87  87	Gray34
+ 89  89  89	Gray35
+ 92  92  92	Gray36
+ 94  94  94	Gray37
+ 97  97  97	Gray38
+ 99  99  99	Gray39
+102 102 102	Gray40
+103 103 103	Granite Gray
+105 105 105	DimGray
+105 105 105	Gray41
+107 107 107	Gray42
+110 110 110	Gray43
+112 112 112	Gray44
+115 115 115	Gray45
+117 117 117	Gray46
+120 120 120	Gray47
+122 122 122	Gray48
+125 125 125	Gray49
+127 127 127	Gray50
+130 130 130	Gray51
+133 133 133	Gray52
+135 135 135	Gray53
+138 138 138	Gray54
+140 140 140	Gray55
+143 143 143	Gray56
+145 145 145	Gray57
+148 148 148	Gray58
+150 150 150	Gray59
+153 153 153	Gray60
+156 156 156	Gray61
+158 158 158	Gray62
+161 161 161	Gray63
+163 163 163	Gray64
+166 166 166	Gray65
+168 168 168	Gray66
+171 171 171	Gray67
+173 173 173	Gray68
+176 176 176	Gray69
+179 179 179	Gray70
+181 181 181	Gray71
+184 184 184	Gray72
+186 186 186	Gray73
+189 189 189	Gray74
+190 190 190	Gray
+191 191 191	Gray75
+192 192 192	Silver
+194 194 194	Gray76
+196 196 196	Gray77
+199 199 199	Gray78
+201 201 201	Gray79
+204 204 204	Gray80
+207 207 207	Gray81
+209 209 209	Gray82
+211 211 211	LightGray
+212 212 212	Gray83
+214 214 214	Gray84
+217 217 217	Gray85
+219 219 219	Gray86
+220 220 220	Gainsboro
+222 222 222	Gray87
+224 224 224	Gray88
+227 227 227	Gray89
+229 229 229	Gray90
+232 232 232	Gray91
+235 235 235	Gray92
+237 237 237	Gray93
+240 240 240	Gray94
+242 242 242	Gray95
+245 245 245	WhiteSmoke
+247 247 247	Gray97
+250 250 250	Gray98
+252 252 252	Gray99
+255 255 255	White
+139 137 137	Snow4
+205 201 201	Snow3
+ 59  47  47	Black Coffee
+238 233 233	Snow2
+139 105 105	RosyBrown4
+153 102 102	Copper Rose
+144  93  93	Rose Taupe
+192 153 153	Tuscany
+188 143 143	RosyBrown
+124  72  72	Tuscan Red
+165  83  83	Middle Red Purple
+205 155 155	RosyBrown3
+139  58  58	IndianRed4
+ 60  20  20	Dark Sienna
+205  92  92	IndianRed
+205  85  85	IndianRed3
+165  42  42	Brown
+139  35  35	Brown4
+112  28  28	Persian Plum
+204  51  51	Persian Red
+205  51  51	Brown3
+238 180 180	RosyBrown2
+178  34  34	Firebrick
+128  24  24	Falu Red
+139  26  26	Firebrick4
+205  38  38	Firebrick3
+244 194 194	Baby Pink
+179  27  27	Carnelian
+240 128 128	LightCoral
+238  99  99	IndianRed2
+238  59  59	Brown2
+238  44  44	Firebrick2
+ 74   0   0	Oxblood
+139   0   0	Red4
+205   0   0	Red3
+238   0   0	Red2
+255   0   0	Red1
+255  48  48	Firebrick1
+255  64  64	Brown1
+255 106 106	IndianRed1
+255 193 193	RosyBrown1
+255 250 250	Snow1
+222 165 164	Pastel Pink
+247 191 190	Spanish Pink
+255   8   0	Candy Apple Red
+251  77  70	Tart Orange
+196 174 173	Silver Pink
+168  55  49	Sweet Brown
+185  78  72	Deep chestnut
+255  83  73	Red Orange
+235  76  66	Carmine Pink
+124  10   2	Barn Red
+248 131 121	Coral Pink
+227  66  52	Cinnabar
+227  66  52	Vermillion
+205 183 181	MistyRose3
+175  64  53	Medium Carmine
+ 67  48  46	Old Burgundy
+164  90  82	Redwood
+255 228 225	MistyRose1
+250 128 114	Salmon
+254 111  94	Bittersweet
+238 213 210	MistyRose2
+233  92  75	Fire Opal
+ 89  39  32	Caput Mortuum
+139 125 123	MistyRose4
+201  90  73	Cedar Chest
+161 122 116	Burnished Brown
+255  36   0	Scarlet
+121  68  59	Bole
+138  51  36	Burnt Umber
+205  79  57	Tomato3
+238  92  66	Tomato2
+255  99  71	Tomato1
+255  40   0	Ferrari Red
+139  54  38	Tomato4
+250  91  61	Orange Soda
+254 186 173	Melon
+205  91  69	Coral3
+139  62  47	Coral4
+238 106  80	Coral2
+255 114  86	Coral1
+149  69  53	Chestnut
+226 114  91	Terra Cotta
+255  90  54	Portland Orange
+255 160 137	Vivid Tangerine
+255 110  74	Outrageous Orange
+152 129 123	Cinereous
+255  56   0	Coquelicot
+238 130  98	Salmon2
+203 109  81	Copper Red
+233 116  81	Burnt Sienna
+205 112  84	Salmon3
+139  76  57	Salmon4
+255 140 105	Salmon1
+229 142 115	Middle Red
+233 150 122	DarkSalmon
+139  37   0	OrangeRed4
+205  55   0	OrangeRed3
+255 127  80	Coral
+238  64   0	OrangeRed2
+255  69   0	OrangeRed1
+203  65  11	Sinopia
+238 149 114	LightSalmon2
+255 160 122	LightSalmon1
+139  87  66	LightSalmon4
+205 129  98	LightSalmon3
+243 122  72	Mandarin
+183  65  14	Rust
+255  79   0	International Orange
+205 104  57	Sienna3
+238 121  66	Sienna2
+255 130  71	Sienna1
+160  82  45	Sienna
+139  71  38	Sienna4
+192  64   0	Mahogany
+255 130  67	Mango Tango
+135  66  31	Fuzzy Wuzzy
+255  88   0	Orange (Crayola)
+ 89  38  11	Seal Brown
+201 192 187	Pale Silver
+255 221 202	Unbleached Silk
+159 129 112	Beaver
+251 206 177	Apricot
+222 170 136	Tumbleweed
+ 61  43  31	Bistre
+255 117  24	Pumpkin
+111  78  55	Coffee
+255 245 238	Seashell1
+238 118  33	Chocolate2
+205 102  29	Chocolate3
+255 127  36	Chocolate1
+210 105  30	Chocolate
+139  69  19	SaddleBrown
+204  85   0	Burnt Orange
+232  97   0	Spanish Orange
+237 201 175	Desert Sand
+102  66  40	Van Dyke Brown
+128  70  27	Russet
+166 123  91	French Beige
+255 203 164	Deep Peach
+160 120  90	Chamoisee
+205 197 191	Seashell3
+217 144  88	Persian Orange
+238 229 222	Seashell2
+139 134 130	Seashell4
+255 189 136	Macaroni and Cheese
+ 72  60  50	Taupe
+244 164  96	SandyBrown
+238 203 173	PeachPuff2
+205 175 149	PeachPuff3
+237 135  45	Cadmium Orange
+255 218 185	PeachPuff1
+139 119 101	PeachPuff4
+184 115  51	Copper
+255 165  79	Tan1
+139  90  43	Tan4
+238 154  73	Tan2
+205 133  63	Tan3
+229 170 112	Fawn
+238 118   0	DarkOrange2
+139  69   0	DarkOrange4
+205 127  50	Bronze
+205 102   0	DarkOrange3
+255 127   0	DarkOrange1
+244 240 236	Isabelline
+236 177 118	Middle Yellow Red
+255 153  51	Deep Saffron
+ 16  12   8	Smoky Black
+250 240 230	Linen
+204 119  34	Ochre
+248 184 120	Mellow Apricot
+101  67  33	Dark Brown
+112  66  20	Sepia
+167  85   2	Windsor Tan
+254 216 177	Light Orange
+255 163  67	Neon Carrot
+205 183 158	Bisque3
+255 228 196	Bisque1
+238 213 183	Bisque2
+139 134 128	Middle Grey
+193 154 107	Camel
+237 145  33	Carrot Orange
+255 140   0	DarkOrange
+242 133   0	Tangerine
+205 192 176	AntiqueWhite3
+255 239 219	AntiqueWhite1
+139 115  85	Burlywood4
+219 215 210	Timberwolf
+238 223 204	AntiqueWhite2
+238 197 145	Burlywood2
+255 211 155	Burlywood1
+205 170 125	Burlywood3
+139 125 107	Bisque4
+222 184 135	Burlywood
+225 169  95	Earth Yellow
+169 154 134	Grullo
+250 235 215	AntiqueWhite
+133 109  77	French Bistre
+255 174  66	Yellow Orange
+210 180 140	Tan
+176 101   0	Ginger
+250 214 165	Deep Champagne
+227 168  87	Indian Yellow
+139 131 120	AntiqueWhite4
+228 132   0	Fulvous
+238 207 161	NavajoWhite2
+255 222 173	NavajoWhite1
+255 235 205	BlanchedAlmond
+139 121  94	NavajoWhite4
+205 179 139	NavajoWhite3
+153 101  21	Golden Brown
+247 231 206	Champagne
+255 239 213	PapayaWhip
+255 159   0	Orange Peel
+200 173 127	Light French Beige
+255 228 181	Moccasin
+234 162  33	Marigold
+238 154   0	Orange2
+255 165   0	Orange1
+139  90   0	Orange4
+139 126 102	Wheat4
+205 133   0	Orange3
+245 222 179	Wheat
+253 245 230	OldLace
+255 231 186	Wheat1
+255 229 180	Peach
+227 218 201	Bone
+205 186 150	Wheat3
+255 167   0	Chrome Yellow
+238 216 174	Wheat2
+228 155  15	Gamboge
+218 145   0	Harvest Gold
+255 250 240	FloralWhite
+229 228 226	Platinum
+156 124  56	Metallic Sunburst
+239 223 187	Dutch White
+255 248 231	Cosmic Latte
+255 185  15	DarkGoldenrod1
+150 113  23	Mode Beige
+133 117  78	Gold Fusion
+238 173  14	DarkGoldenrod2
+205 149  12	DarkGoldenrod3
+139 101   8	DarkGoldenrod4
+184 134  11	DarkGoldenrod
+139 105  20	Goldenrod4
+218 165  32	Goldenrod
+255 193  37	Goldenrod1
+238 180  34	Goldenrod2
+205 155  29	Goldenrod3
+250 231 181	Banana Mania
+255 186   0	Selective Yellow
+204 160  29	Lemon Curry
+253 190   2	Mango
+255 191   0	Amber
+255 204  51	Sunglow
+244 196  48	Saffron
+255 196  12	Mikado Yellow
+240 234 214	Eggshell
+211 175  55	Metallic Gold
+252 194   0	Golden Poppy
+255 219  88	Mustard
+246 234 190	Lemon Meringue
+248 222 126	Jasmine
+255 248 220	Cornsilk1
+243 229 171	Medium Champagne
+243 229 171	Vanilla
+244 202  22	Jonquil
+238 232 205	Cornsilk2
+240 220 130	Buff
+205 200 177	Cornsilk3
+207 181  59	Old Gold
+238 220 130	LightGoldenrod2
+250 240 190	Blond
+197 179  88	Vegas Gold
+255 236 139	LightGoldenrod1
+205 190 112	LightGoldenrod3
+139 129  76	LightGoldenrod4
+139 117   0	Gold4
+139 136 120	Cornsilk4
+238 221 130	Light
+255 215   0	Gold1
+205 173   0	Gold3
+238 201   0	Gold2
+255 216   0	School Bus Yellow
+233 214 107	Arylide Yellow
+255 225  53	Banana Yellow
+128 117  50	Spanish Bistre
+181 166  66	Brass
+245 224  80	Minion Yellow
+255 223   0	Golden Yellow
+254 223   0	Yellow Pantone
+238 233 191	LemonChiffon2
+187 180 119	Misty Moss
+205 201 165	LemonChiffon3
+255 250 205	LemonChiffon1
+240 230 140	Khaki
+251 236  93	Corn
+228 217 111	Straw
+228 208  10	Citrine
+238 232 170	PaleGoldenrod
+139 134  78	Khaki4
+255 246 143	Khaki1
+188 184 138	Sage
+255 235   0	Middle Yellow
+240 225  48	Dandelion
+205 198 115	Khaki3
+238 230 133	Khaki2
+139 137 112	LemonChiffon4
+189 183 107	DarkKhaki
+255 239   0	Canary Yellow
+255 244  79	Lemon Yellow
+253 238   0	Aureolin
+255 253 208	Cream
+255 246   0	Cadmium Yellow
+238 230   0	Titanium Yellow
+252 247  94	Icterine
+255 247   0	Lemon
+181 179  92	Olive Green
+236 235 189	Pale Spring Bud
+132 132 130	Battleship Gray
+139 139 131	Ivory4
+139 139 122	LightYellow4
+205 205 193	Ivory3
+205 205 180	LightYellow3
+238 238 224	Ivory2
+238 238 209	LightYellow2
+245 245 220	Beige
+250 250 210	LightGoldenrodYellow
+255 255 102	Laser Lemon
+128 128   0	Olive
+139 139   0	Yellow4
+205 205   0	Yellow3
+238 238   0	Yellow2
+255 255   0	Yellow1
+255 255  49	Daffodil
+255 255 224	LightYellow1
+255 255 240	Ivory1
+255 255 153	Canary
+253 255   0	Lemon Glacier
+159 169  31	Citron
+176 191  26	Acid Green
+209 226  49	Pear
+202 224  13	Bitter Lemon
+232 244 140	Key Lime
+ 75  83  32	Army Green
+ 59  60  54	Black Olive
+206 255   0	Volt
+227 249 136	Mindaro
+172 191  96	Middle Green Yellow
+204 255   0	Electric Lime
+191 255   0	Bitter Lime
+138 154  91	Moss Green
+105 139  34	OliveDrab4
+192 255  62	OliveDrab1
+107 142  35	OliveDrab
+ 74  93  35	Dark Moss Green
+179 238  58	OliveDrab2
+154 205  50	YellowGreen
+167 252   0	Spring Bud
+ 85 107  47	DarkOliveGreen
+202 255 112	DarkOliveGreen1
+110 139  61	DarkOliveGreen4
+188 238 104	DarkOliveGreen2
+162 205  90	DarkOliveGreen3
+173 255  47	GreenYellow
+167 244  50	Green Lizard
+ 68  76  56	Rifle Green
+178 236  93	Inchworm
+ 42  47  35	Pine Tree
+154 185 115	Olivine
+127 255   0	Chartreuse1
+102 205   0	Chartreuse3
+ 69 139   0	Chartreuse4
+118 238   0	Chartreuse2
+ 94 140  49	Maximum Green
+124 252   0	LawnGreen
+120 134 107	Camouflage Green
+ 80 125  42	Sap Green
+135 169 107	Asparagus
+135 255  42	Spring Frost
+169 186 157	Laurel Green
+102 255   0	Bright Green
+147 197 114	Pistachio
+233 255 219	Nyanza
+ 85  93  80	Ebony
+208 240 192	Tea Green
+ 76 187  23	Kelly Green
+ 53  66  48	Kombu Green
+ 63 255   0	Harlequin
+ 25  89   5	Lincoln Green
+ 79 121  66	Fern Green
+116 195 101	Mantis
+ 57 255  20	Neon Green
+ 76 145  65	May Green
+168 228 160	Granny Smith Apple
+ 19 136   8	India Green
+114 116 114	Nickel
+131 139 131	Honeydew4
+193 205 193	Honeydew3
+105 139 105	DarkSeaGreen4
+103 146 103	Russian Green
+ 84 139  84	PaleGreen4
+143 188 143	DarkSeaGreen
+224 238 224	Honeydew2
+155 205 155	DarkSeaGreen3
+124 205 124	PaleGreen3
+ 34 139  34	Forest Green
+ 34 139  34	ForestGreen
+ 50 205  50	LimeGreen
+180 238 180	DarkSeaGreen2
+144 238 144	PaleGreen2
+152 251 152	PaleGreen
+  0 139   0	Green4
+  0 205   0	Green3
+  0 238   0	Green2
+  0 255   0	Green1
+193 255 193	DarkSeaGreen1
+240 255 240	Honeydew1
+  0 100   0	DarkGreen
+152 255 152	Mint Green
+154 255 154	PaleGreen1
+172 225 175	Celadon
+ 53  94  59	Hunter Green
+ 77 140  87	Middle Green
+150 200 162	Eton Blue
+178 190 181	Ash Grey
+115 134 120	Xanadu
+  3 192  60	Dark Pastel Green
+ 80 200 120	Emerald
+163 193 173	Cambridge Blue
+ 11 218  81	Malachite
+ 77  93  83	Feldgrau
+  0 173  67	Green (Pantone)
+ 78 238 148	SeaGreen2
+ 84 255 159	SeaGreen1
+ 46 139  87	SeaGreen4
+ 67 205 128	SeaGreen3
+ 60 179 113	MediumSeaGreen
+  1  68  33	UP Forest Green
+  0 165  80	Green (Pigment)
+  0 238 118	SpringGreen2
+  0 139  69	SpringGreen4
+  0 205 102	SpringGreen3
+  0 255 127	SpringGreen1
+245 255 250	MintCream
+ 23 114  69	Dark Spring Green
+ 18  53  36	Phthalo Green
+  0 112  60	Dartmouth Green
+170 240 209	Magic Mint
+  0  66  37	British Racing Green
+  0 107  60	Cadmium Green
+102 221 170	Medium Aquamarine
+  0 171 102	GO Green
+  0 158  96	Shamrock Green
+ 72 191 145	Ocean Green
+  0 250 154	MediumSpringGreen
+ 62 180 137	Mint
+  0 168 107	Jade
+ 28 172 120	Green (Crayola)
+102 205 170	Medium
+102 205 170	MediumAquamarine
+127 255 212	Aquamarine1
+118 238 198	Aquamarine2
+ 69 139 116	Aquamarine4
+ 64 130 109	Viridian
+ 48 186 143	Mountain Meadow
+ 27  77  62	Brunswick Green
+ 26  36  33	Dark Jungle Green
+ 41 171 135	Jungle Green
+  0 127  92	Spanish Viridian
+ 49 145 119	Illuminating Emerald
+  0  86  63	Castleton Green
+168 195 188	Opal
+  0 204 153	Caribbean Green
+ 57 167 142	Zomp
+ 24  69  59	MSU Green
+ 86 136 125	Wintergreen Dream
+110 174 161	Green Sheen
+  0 127 102	Generic Viridian
+  0 117  94	Tropical Rainforest
+141 217 204	Middle Blue Green
+ 58 176 158	Keppel
+  0 166 147	Persian Green
+ 64 224 208	Turquoise
+ 47 132 124	Celadon Green
+  1 121 111	Pine Green
+ 49 120 115	Myrtle Green
+  0 255 239	Turquoise Blue
+ 32 178 170	LightSeaGreen
+ 67 179 174	Verdigris
+  8 232 222	Bright Turquoise
+ 72 209 204	MediumTurquoise
+ 10 186 181	Tiffany Blue
+ 21 244 238	Flourescent Blue
+  0  75  73	Deep Jungle Green
+131 139 139	Azure4
+122 139 139	LightCyan4
+193 205 205	Azure3
+102 139 139	PaleTurquoise4
+180 205 205	LightCyan3
+ 47  79  79	DarkSlateGray
+ 82 139 139	DarkSlateGray4
+224 238 238	Azure2
+150 205 205	PaleTurquoise3
+121 205 205	DarkSlateGray3
+209 238 238	LightCyan2
+ 48 191 191	Maximum Blue Green
+175 238 238	PaleTurquoise
+174 238 238	PaleTurquoise2
+141 238 238	DarkSlateGray2
+  0 128 128	Teal
+  0 139 139	Cyan4
+  0 205 205	Cyan3
+  0 238 238	Cyan2
+  0 255 255	Aqua
+  0 255 255	Cyan1
+178 255 255	Celeste
+224 255 255	LightCyan1
+240 255 255	Azure1
+  0  66  66	Warm Black
+  0 116 116	Skobeloff
+151 255 255	DarkSlateGray1
+187 255 255	PaleTurquoise1
+  0 150 152	Viridian Green
+  0 206 209	DarkTurquoise
+ 95 158 160	CadetBlue
+  0 134 139	Turquoise4
+  0 229 238	Turquoise2
+  0 197 205	Turquoise3
+  0 245 255	Turquoise1
+125 249 255	Electric Blue
+ 83 134 139	CadetBlue4
+142 229 238	CadetBlue2
+122 197 205	CadetBlue3
+152 245 255	CadetBlue1
+ 10 126 140	Metallic Seaweed
+167 216 222	Crystal
+176 224 230	PowderBlue
+  0  73  83	Midnight Green
+126 212 230	Middle Blue
+ 28 169 201	Pacific Blue
+ 13 152 186	Blue Green
+  0 204 255	Vivid Sky Blue
+ 29 172 214	Bright Cerulean
+104 131 139	LightBlue4
+ 54 117 136	Teal Blue
+ 74 100 108	Deep Space Sparkle
+173 216 230	LightBlue
+ 71 171 204	Maxmum Blue
+  0 154 205	DeepSkyBlue3
+178 223 238	LightBlue2
+191 239 255	LightBlue1
+  0 191 255	DeepSkyBlue1
+  0 104 139	DeepSkyBlue4
+  0 178 238	DeepSkyBlue2
+154 192 205	LightBlue3
+  0 122 165	Cg Blue
+  0 123 167	Cerulean
+135 206 235	SkyBlue
+137 207 240	Baby Blue
+140 190 214	Dark Sky Blue
+ 42  52  57	Gunmetal
+139 168 183	Pewter Blue
+147 204 234	Light Cornflower Blue
+141 182 205	LightSkyBlue3
+164 211 238	LightSkyBlue2
+176 226 255	LightSkyBlue1
+ 96 123 139	LightSkyBlue4
+  0 109 176	Honolulu Blue
+135 206 250	LightSkyBlue
+  0 114 187	French Blue
+ 54  69  79	Charcoal
+108 166 205	SkyBlue3
+ 86 160 211	Carolina Blue
+135 206 255	SkyBlue1
+  0  49  83	Prussian Blue
+126 192 238	SkyBlue2
+ 74 112 139	SkyBlue4
+115 194 251	Maya Blue
+145 163 176	Cadet Grey
+155 196 226	Pale Cerulean
+188 212 230	Pale Aqua
+ 92 172 238	SteelBlue2
+ 79 148 205	SteelBlue3
+113 166 210	Iceberg
+ 70 130 180	SteelBlue
+ 99 184 255	SteelBlue1
+ 54 100 139	SteelBlue4
+109 155 195	Cerulean Frost
+240 248 255	AliceBlue
+ 24 116 205	DodgerBlue3
+ 30 144 255	DodgerBlue1
+ 28 134 238	DodgerBlue2
+ 16  78 139	DodgerBlue4
+112 128 144	SlateGray
+119 136 153	LightSlateGray
+159 182 205	SlateGray3
+ 38  97 156	Lapis Lazuli
+ 49 140 231	Bleu de France
+ 25 116 210	Bright Navy Blue
+198 226 255	SlateGray1
+185 211 238	SlateGray2
+108 123 139	SlateGray4
+  0  33  71	Oxford Blue
+108 160 220	Little Boy Blue
+119 181 254	French Sky Blue
+110 123 139	LightSteelBlue4
+ 21  96 189	Denim
+162 181 205	LightSteelBlue3
+188 210 238	LightSteelBlue2
+  0 112 255	Brandeis Blue
+176 196 222	LightSteelBlue
+202 225 255	LightSteelBlue1
+ 36 107 206	Celtic Blue
+  0  71 171	Cobalt
+ 91 146 229	United Nations Blue
+ 96 130 182	Glaucous
+ 15  82 186	Sapphire
+  0  72 186	Absolute Zero
+100 149 237	CornflowerBlue
+ 68 108 207	Han Blue
+ 42  82 190	Cerulean Blue
+ 58  95 205	RoyalBlue3
+ 67 110 238	RoyalBlue2
+ 72 118 255	RoyalBlue1
+ 39  64 139	RoyalBlue4
+ 65 105 225	RoyalBlue
+ 16  52 166	Egyptian Blue
+162 173 208	Wild Blue Yonder
+ 34  67 182	Denim Blue
+197 203 225	Light Periwinkle
+ 65 102 245	Ultramarine Blue
+140 146 172	Cool Grey
+ 28  57 187	Persian Blue
+ 70 102 255	Neon Blue
+151 154 170	Manatee
+  0  24 168	Blue (Pantone)
+  0  20 168	Zaffre
+  0  15 137	Phthalo Blue
+162 162 208	Blue Bell
+172 172 230	Maximum Blue Purple
+ 25  25 112	MidnightBlue
+230 230 250	Lavender
+  0   0 128	NavyBlue
+  0   0 139	Blue4
+  0   0 205	MediumBlue
+  0   0 238	Blue2
+  0   0 255	Blue1
+204 204 255	Lavender Blue
+248 248 255	GhostWhite
+ 46  45 136	Cosmic Cobalt
+196 195 208	Lavender Gray
+ 90  79 207	Iris
+ 79  66 181	Ocean Blue
+ 96  80 220	Majorelle Blue
+105  89 205	SlateBlue3
+131 111 255	SlateBlue1
+106  90 205	SlateBlue
+ 71  60 139	SlateBlue4
+132 112 255	LightSlateBlue
+122 103 238	SlateBlue2
+ 72  61 139	DarkSlateBlue
+123 104 238	MediumSlateBlue
+ 89  70 178	Plump Purple
+ 63   0 255	Ultramarine
+ 82  24 250	Han Purple
+ 50  18 122	Persian Indigo
+ 93  71 139	MediumPurple4
+159 121 238	MediumPurple2
+137 104 205	MediumPurple3
+147 112 219	MediumPurple
+171 130 255	MediumPurple1
+139 114 190	Middle Blue Purple
+111   0 255	Electric Indigo
+102  51 153	Rebeccapurple
+153 102 204	Amethyst
+ 50  23  77	Russian Violet
+115  79 150	Dark Lavender
+155  48 255	Purple1
+138  43 226	BlueViolet
+145  44 238	Purple2
+125  38 205	Purple3
+ 85  26 139	Purple4
+191 148 228	Bright Lavender
+ 75   0 130	Indigo
+181 126 220	Lavender (Floral)
+224 176 255	Mauve
+160  32 240	Purple
+159   0 255	Vivid Violet
+214 202 221	Languid Lavender
+136   6 206	French Violet
+104  34 139	DarkOrchid4
+178  58 238	DarkOrchid2
+191  62 255	DarkOrchid1
+153  50 204	DarkOrchid
+154  50 205	DarkOrchid3
+201 160 220	Wisteria
+209 159 232	Bright Ube
+148   0 211	DarkViolet
+108  48 130	Eminence
+191   0 255	Electric Purple
+216 145 239	Bright Lilac
+171 146 179	Glossy Grape
+223 115 255	Heliotrope
+180  82 205	MediumOrchid3
+209  95 238	MediumOrchid2
+224 102 255	MediumOrchid1
+122  55 139	MediumOrchid4
+186  85 211	MediumOrchid
+134  96 142	French Lilac
+252 116 253	Pink Flamingo
+139 123 139	Thistle4
+139 102 139	Plum4
+205 181 205	Thistle3
+216 191 216	Thistle
+200 162 200	Lilac
+205 150 205	Plum3
+238 210 238	Thistle2
+193  84 193	Deep Fuchsia
+212 115 212	French Mauve
+204  51 204	Steel Pink
+238 174 238	Plum2
+238 130 238	Violet
+128   0 128	Patriarch (Purple)
+139   0 139	Magenta4
+205   0 205	Magenta3
+238   0 238	Magenta2
+255   0 255	Magenta
+255 111 255	Ultra Pink
+255 225 255	Thistle1
+255 187 255	Plum1
+139  71 137	Orchid4
+218 112 214	Orchid
+205 105 201	Orchid3
+255 131 250	Orchid1
+238 122 233	Orchid2
+121 104 120	Old Lavender
+142  69 133	Plum
+104  40  96	Palatinate Purple
+189  51 164	Byzantine
+174 152 170	Lilac Luster
+112  41  99	Byzantium
+255  29 206	Hot Magenta
+226 156 210	Orchid (Crayola)
+ 93  57  84	Dark Byzantium
+252  15 192	Shocking Pink
+183 104 162	Pearly Purple
+183 132 167	Opera Maue
+139 133 137	Taupe Gray
+255 102 204	Rose Pink
+244   0 161	Hollywood Cerise
+208  32 144	VioletRed
+233  54 167	Frostbite
+139  28  98	Maroon4
+199  21 133	MediumVioletRed
+205  41 144	Maroon3
+238  48 167	Maroon2
+255  52 179	Maroon1
+207 107 169	Super Pink
+153 122 141	Mountbatten Pink
+217 130 181	Middle Purple
+102   2  60	Tyrian Purple
+254  40 162	Persian Rose
+159  69 118	Magenta Haze
+228   0 124	Mexican Pink
+139  10  80	DeepPink4
+135  50  96	Boysenberry
+238  18 137	DeepPink2
+255  20 147	DeepPink1
+205  16 118	DeepPink3
+165  11  94	Jazzberry Jam
+197  75 140	Mulberry
+215  72 148	Pink (Pantone)
+247 127 190	Persian Pink
+138  73 107	Twilight Lavender
+120  24  74	Pansy Purple
+255  67 164	Wild Strawberry
+ 97  64  81	Eggplant
+173  67 121	Mystic Maroon
+246  83 166	Magenta (Crayola)
+218  50 135	Deep Cerise
+249  66 158	Rose Bonbon
+212 112 162	Wild Orchid
+255 105 180	HotPink
+255   0 127	Rose
+139  58  98	HotPink4
+255 110 180	HotPink1
+238 106 167	HotPink2
+255  85 163	Brilliant Rose
+139  34  82	VioletRed4
+255  62 150	VioletRed1
+238  58 140	VioletRed2
+205  50 120	VioletRed3
+204  57 123	Fuchsia Purple
+205  96 144	HotPink3
+255 188 217	Cotton Candy
+208  65 126	Magenta (Pantone)
+215  24 104	Dogwood Rose
+103  49  71	Old Mauve
+255 218 233	Mimi Pink
+255 166 201	Carnation Pink
+227  11  93	Raspberry
+199  67 117	Fuchsia Rose
+224  17  95	Ruby
+139 131 134	LavenderBlush4
+176  48  96	Maroon
+245 111 161	Cyclamen
+246  74 138	French Rose
+142  58  89	Quinacridone Magenta
+227  37 107	Razzmatazz
+195  11  78	Pictorial Carmine
+238 224 229	LavenderBlush2
+253 108 158	French Pink
+246 173 198	Nadeshiko Pink
+205 193 197	LavenderBlush3
+255 240 245	LavenderBlush1
+255 130 171	PaleVioletRed1
+219 112 147	Pale
+219 112 147	PaleVioletRed
+239 187 204	Cameo Pink
+205 104 137	PaleVioletRed3
+238 121 159	PaleVioletRed2
+139  71  93	PaleVioletRed4
+242 189 205	Orchid Pink
+222  49  99	Cerise
+253 221 230	Piggy Pink
+145  95 109	Mauve Taupe
+127  23  52	Claret
+252 142 172	Flamingo Pink
+255 145 175	Baker-Miller Pink
+158  94 111	Rose Dust
+243 143 169	Vanilla Ice
+204 136 153	Puce
+128   0  32	Burgundy
+195  33  72	Bright Maroon
+247 143 167	Pink Sherbet
+139  99 108	Pink4
+238 169 184	Pink2
+205 145 158	Pink3
+255 181 197	Pink1
+230  62  98	Paradise Pink
+239 152 170	Mauvelous
+255  53  94	Radical Red
+220  20  60	Crimson
+251  96 127	Brink Pink
+229  43  80	Amaranth
+255 183 197	Cherry Blossom Pink
+191 175 178	Black Shadows
+254  65 100	Neon Fuchsia
+159  29  53	Vivid Burgundy
+255 193 204	Bubble Gum
+255 192 203	Pink
+226   6  44	Medium Candy Apple Red
+196  30  58	Cardinal
+150   0  24	Carmine
+255 182 193	LightPink
+227   0  34	Cadmium Red
+238 162 173	LightPink2
+205 140 149	LightPink3
+203  65  84	Brick Red
+139  95 101	LightPink4
+255 174 185	LightPink1
+114  47  55	Wine
+101   0  11	Rosewood
+250 218 221	Pale Pink
+138 127 128	Rocket Metallic
+157  41  51	Japanese Carmine
+227  38  54	Alizarin crimson
+237  41  57	Imperial Red
+137  63  69	Cordovan
+228 113 122	Candy Pink
+200   8  21	Venetian Red
+174  32  41	Upsdell Red
+204  51  54	Madder Lake
+123  17  19	UP Maroon
+191  79  81	Bittersweet Shimmer
+192 128 129	Old Rose
+ 72   6   7	Bulgarian Rose

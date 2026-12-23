@@ -1,8 +1,8 @@
 GIMP Palette
-Name: XKCD RGB monitor colors
+Name: XKCD RGB
 Columns: 0
 # https://xkcd.com/color/rgb/
-# The 954 most common RGB monitor colors
+# The 954 most common RGB monitor colors.
 # As defined by several hundred thousand participants in the xkcd color name survey.
   0   0   0	black
 255 177 109	apricot
