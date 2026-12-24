@@ -2,9 +2,12 @@
 
 # This is a simple script to generate an HTML preview of all palettes on my system.
 
+script_dir=$(dirname "$0")
+shopt -s nullglob
+
 # Prefix the following line with "pudb3" to debug it.
-./gpl_to_html.py -o all-palettes.html \
-	$PWD/palettes/*.gpl \
+"$script_dir/gpl_to_html.py" -o all-palettes.html \
+	"$script_dir"/../palettes/*.gpl \
 	~/.config/GIMP/*/palettes/*.gpl \
 	~/.steam/steamapps/common/Aseprite/data/palettes/*.gpl \
 	~/.steam/steamapps/common/Aseprite/data/extensions/*palettes/*.gpl \

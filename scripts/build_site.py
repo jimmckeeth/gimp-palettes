@@ -23,7 +23,7 @@ from urllib.parse import quote, urlsplit
 from gpl_convert import DEFAULT_COLUMNS, FORMATS, is_gap, make_zip, real_colors
 from gpl_to_html import GimpPalette, linkify
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
 ASSETS = ['style.css', 'common.js', 'app.js', 'vendor']
 

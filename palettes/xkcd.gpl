@@ -2,10 +2,11 @@ GIMP Palette
 Name: XKCD RGB
 Columns: 0
 # https://xkcd.com/color/rgb/
-# The 954 most common RGB monitor colors.
-# As defined by several hundred thousand participants in the xkcd color name survey.
-# In hue order
+# https://xkcd.com/color/rgb.txt
+# 949 colors from the xkcd color name survey.
+# Sorted by hue, then saturation, then lightness.
   0   0   0	black
+255 255 255	white
 187  63  63	dull red
  75   1   1	dried blood
 132   0   0	dark red
@@ -13,7 +14,7 @@ Columns: 0
 154   2   0	deep red
  74   1   0	mahogany
 219  88  86	pastel red
-196  66  64	red dish
+196  66  64	reddish
 253  89  86	grapefruit
  65   2   0	deep brown
 207  82  78	dark coral
@@ -26,7 +27,7 @@ Columns: 0
 255 121 108	salmon
 200 172 169	pinkish grey
 110  16   5	reddy brown
-153 117 112	red dish grey
+153 117 112	reddish grey
 143  20   2	brick red
 239  64  38	tomato
 255 154 138	peachy pink
@@ -34,12 +35,13 @@ Columns: 0
 160  54  35	brick
 255 244 242	very light pink
 158  54  35	brownish red
+253  65  30	orange red
 242 158 142	blush
 244  50  12	vermillion
 255 111  82	orange pink
 236  45   1	tomato red
 159  35   5	burnt red
-248  72  28	red dish orange
+248  72  28	reddish orange
 244  54   5	orangish red
 139  46  22	red brown
 254 169 147	light salmon
@@ -48,17 +50,18 @@ Columns: 0
 170  39   4	rust red
 255 114  76	pinkish orange
 177 114  97	pinkish brown
-254  66  15	orange red
+254  66  15	orangered
 253  60   6	red orange
 255 177 154	pale salmon
 182 106  80	clay
 222 126  93	dark peach
 146  43   5	brown red
+202 102  65	terracotta
 203 104  67	terracota
-127  43  10	red dish brown
+127  43  10	reddish brown
 254  75   3	blood orange
 217 155 130	pinkish tan
-201 100  59	terracotta
+201 100  59	terra cotta
 154  48   1	auburn
 189 108  72	adobe
 252 130  74	orangish
@@ -71,11 +74,11 @@ Columns: 0
 220  77   1	deep orange
 193  74   9	brick orange
 255  91   0	bright orange
-160  69  14	burntumber
-253 141  73	orange ish
+160  69  14	burnt umber
+253 141  73	orangeish
  65  25   0	chocolate brown
 162 101  62	earth
-176  78  15	burntsienna
+176  78  15	burnt sienna
 255 176 124	peach
 240 131  58	dusty orange
 169  86  30	sienna
@@ -87,7 +90,7 @@ Columns: 0
 135  95  66	cocoa
 182  99  37	copper
 240 148  77	faded orange
-183  82   3	burntsiena
+183  82   3	burnt siena
 172  79   6	cinnamon
 186 158 136	mushroom
  61  28   2	chocolate
@@ -100,22 +103,22 @@ Columns: 0
 251 125   7	pumpkin orange
 157 118  81	mocha
 127  78  30	milk chocolate
-255 216 177	light peach
 203 119  35	brownish orange
+255 216 177	light peach
 150  78   2	warm brown
  52  28   2	dark brown
 177 145 110	pale brown
 202 107   2	browny orange
 178  95   3	orangish brown
-190 100   0	orange brown
 171 126  76	tan brown
+190 100   0	orange brown
 225 119   1	pumpkin
 173 129  80	light brown
 165 126  82	puce
 127 104  78	dark taupe
 172 116  52	leather
 177  96   2	orangey brown
-167  94   9	rawumber
+167  94   9	raw umber
 253 170  72	light orange
 101  55   0	brown
 178 100   0	umber
@@ -137,7 +140,7 @@ Columns: 0
 122 106  79	greyish brown
 178 153 110	dust
 199 172 125	toupe
-154  98   0	rawsienna
+154  98   0	raw sienna
 211 182 131	very light brown
 198 159  89	camel
 203 165  96	sand brown
@@ -149,7 +152,7 @@ Columns: 0
  96  70  15	mud brown
 201 174 116	sandstone
 239 180  53	macaroni and cheese
-255 229 173	palepeach
+255 229 173	pale peach
 168 143  89	dark sand
 178 122   1	golden brown
 209 178 111	tan
@@ -159,16 +162,16 @@ Columns: 0
 136  95   1	poo brown
 196 166  97	sandy brown
 252 176   1	yellow orange
-123  88   4	poop brown
-253 185  21	orange y yellow
+123  88   4	shit brown
+253 185  21	orangey yellow
 204 173  96	desert
 168 121   0	bronze
 172 126   4	mustard brown
 122  89   1	poop brown
 127  94   0	poop
-249 188   8	goldenrod
+249 188   8	golden rod
 191 144   5	ochre
-127  95   0	poop
+127  95   0	shit
 136 104   6	muddy brown
 255 197  18	sunflower
 252 192   6	marigold
@@ -177,6 +180,7 @@ Columns: 0
 251 221 126	wheat
 115  92  18	mud
 203 157   6	yellow ochre
+250 194   5	goldenrod
 247 213  96	light mustard
 244 208  84	maize
 245 191   3	golden
@@ -185,15 +189,15 @@ Columns: 0
 174 139  12	yellowy brown
 155 122   1	yellowish brown
 253 222 108	pale gold
-173 165 135	stone
 168 164 149	greyish
+173 165 135	stone
 213 171   9	burnt yellow
 253 220  92	light gold
 148 119   6	puke brown
 142 118  24	hazel
 191 155  12	ocher
-143 115   3	poo
 181 148  16	dark gold
+143 115   3	poo
 175 168 139	bland
 241 218 122	sandy
 255 227 110	yellow tan
@@ -201,7 +205,7 @@ Columns: 0
 168 137   5	dark mustard
 219 180  12	gold
 230 218 166	beige
-173 144  13	baby poop brown
+173 144  13	baby shit brown
 252 225 102	sand yellow
 159 131   3	diarrhea
 155 143  85	dark khaki
@@ -232,7 +236,7 @@ Columns: 0
 208 193   1	ugly yellow
 194 183   9	olive yellow
 170 166  98	khaki
-255 252 196	eggshell
+255 252 196	egg shell
 252 246 121	straw
 112 108  17	brown green
 255 250 134	manilla
@@ -253,14 +257,15 @@ Columns: 0
 255 254  64	canary yellow
 252 252 129	yellowish tan
 165 165   2	puke
-255 255 228	off white
-255 255 203	ivory
-255 255 132	pale yellow
 255 255  20	yellow
 255 255 126	banana
 255 255 129	butter
-255 255 194	cream
+255 255 132	pale yellow
 255 255 182	creme
+255 255 194	cream
+255 255 203	ivory
+255 255 212	eggshell
+255 255 228	off white
 254 255 127	faded yellow
 253 255  56	lemon yellow
 241 243  63	off yellow
@@ -278,17 +283,17 @@ Columns: 0
 168 181   4	mustard green
 182 196   6	baby puke green
 181 195   6	bile
-117 128   0	poop green
+117 128   0	shit green
 172 187  13	snot
 201 209 121	greenish beige
-111 118  50	olivedrab
+111 118  50	olive drab
 111 124   0	poop green
 208 228  41	sickly yellow
  55  62   2	dark olive
-136 151  23	baby poop green
+136 151  23	baby shit green
 154 174   7	puke green
 148 166  23	pea soup green
-181 206   8	green yellow
+181 206   8	green/yellow
 116 133   0	swamp green
 108 122  14	murky green
 148 172   2	barf green
@@ -319,24 +324,27 @@ Columns: 0
 193 248  10	chartreuse
 127 143  78	camo
 191 241  40	yellowy green
+201 255  39	green yellow
 135 169  34	avocado green
 185 204 129	pale olive
  75  93  22	army green
 153 204   4	slime green
 114 134  57	khaki green
 144 177  52	avocado
-187 249  15	yellow green
+187 249  15	yellowgreen
 164 190  92	light olive green
 169 190 112	tan green
+200 253  61	yellow/green
 132 183   1	dark lime
  75  97  19	camouflage green
+192 251  45	yellow green
 102 126  44	dirty green
 203 248  95	pear
 191 254  40	lemon lime
  82 101  37	camo green
 173 248   2	lemon green
 126 189   1	dark lime green
-168 255   4	electriclime
+168 255   4	electric lime
 105 131  57	swamp
 102 124  62	military green
 177 210 123	pale olive green
@@ -367,7 +375,7 @@ Columns: 0
 118 153  88	moss
 174 253 108	light lime
  88 188   8	frog green
-174 255 110	keylime
+174 255 110	key lime
  77 164   9	lawn green
 112 178  63	nasty green
 193 253 149	celery
@@ -385,9 +393,9 @@ Columns: 0
 183 225 161	light grey green
 135 174 115	sage
 143 182 123	lichen
- 94 220  31	green apple
 125 127 124	medium grey
 216 220 214	light grey
+ 94 220  31	green apple
 189 248 163	tea green
  97 222  42	toxic green
 200 255 176	light light green
@@ -398,14 +406,15 @@ Columns: 0
 150 174 141	greenish grey
 136 179 120	sage green
 116 166  98	dull green
-134 161 125	grey green
+146 149 145	grey
+134 161 125	grey/green
 188 236 172	light sage
 199 253 181	pale green
-146 149 145	grey
 177 252 153	pale light green
  21  68   6	forrest green
 119 146 111	green grey
  84 141  68	fern green
+150 249 123	light green
  99 169  80	fern
 176 255 157	pastel green
 105 216  79	fresh green
@@ -415,6 +424,7 @@ Columns: 0
  95 160  82	muted green
 178 251 165	light pastel green
  47 239  16	vivid green
+120 155 115	grey green
 130 166 125	greyish green
 117 253  99	lighter green
 123 178 116	faded green
@@ -427,6 +437,7 @@ Columns: 0
   6  46   3	very dark green
  89 133  86	dark sage
  44 250  31	radioactive green
+  3  53   0	dark green
 118 169 115	dusty green
  11  64   8	hunter green
  10 255   2	fluro green
@@ -442,10 +453,10 @@ Columns: 0
  37 255  41	hot green
   1 255   7	bright green
  99 179 101	boring green
-  5  73   7	dark green
+  5  73   7	darkgreen
  21 176  26	green
  78 253  84	light neon green
-118 255 123	light green
+118 255 123	lightgreen
  83 254  92	light bright green
  79 145  83	light forest green
 182 255 187	light mint
@@ -468,7 +479,7 @@ Columns: 0
 155 229 170	hospital green
  84 172 104	algae
 144 253 169	foam green
-152 246 176	light seagreen
+152 246 176	light sea green
   2 171  46	kelly green
   1 149  41	irish green
  10  72  30	pine green
@@ -490,7 +501,7 @@ Columns: 0
   1 160  73	emerald
  86 252 162	light green blue
  83 252 161	sea green
- 32 249 134	winter green
+ 32 249 134	wintergreen
  43 175 106	jade green
  33 195 111	algae green
  11 247 125	minty green
@@ -506,7 +517,7 @@ Columns: 0
 165 251 213	pale turquoise
   5  71  42	evergreen
  50 191 132	greenish teal
- 43 177 121	blue y green
+ 43 177 121	bluey green
 144 228 193	light teal
 123 253 199	light aquamarine
  61 153 115	ocean green
@@ -516,8 +527,9 @@ Columns: 0
  31 167 116	jade
  12 181 119	green teal
  30 145 103	viridian
-  5 255 166	bright seagreen
+  5 255 166	bright sea green
  17 135  93	dark sea green
+ 35 196 139	greenblue
 130 203 178	pale teal
 126 244 204	light turquoise
  42 254 183	greenish cyan
@@ -528,15 +540,18 @@ Columns: 0
   0 251 176	greenish turquoise
 184 255 235	pale aqua
  94 155 138	grey teal
-  1 192 141	green blue
+  1 192 141	green/blue
  66 179 149	greeny blue
  52  56  55	charcoal
  46 232 187	aqua marine
  95 158 143	dull teal
+  6 180 139	green blue
   1 249 198	bright teal
 123 242 218	tiffany blue
+  4 216 178	aquamarine
  31  99  87	dark green blue
  76 144 133	dusty teal
+ 19 126 109	blue green
  19 234 201	aqua
 196 255 247	eggshell blue
  36 188 168	tealish
@@ -544,7 +559,7 @@ Columns: 0
 214 255 250	ice
   6 194 172	turquoise
   0  82  73	dark blue green
- 15 155 142	blue green
+ 15 155 142	blue/green
   2 147 134	teal
 202 255 251	light light blue
  60 153 146	sea
@@ -558,8 +573,9 @@ Columns: 0
   4  92  90	dark turquoise
  15 254 249	bright turquoise
   1 115 113	dark aquamarine
+  1 122 121	bluegreen
  54  55  55	dark grey
-  7  13  13	almostblack
+  7  13  13	almost black
 208 254 254	pale blue
   0 255 255	cyan
 212 255 255	really light blue
@@ -575,10 +591,10 @@ Columns: 0
   8 120 127	deep aqua
   2 216 233	aqua blue
   6 177 196	turquoise blue
-152 239 249	robins egg blue
+152 239 249	robin's egg blue
   0  95 106	petrol
-109 237 253	robins egg
-138 241 254	robinegg blue
+109 237 253	robin's egg
+138 241 254	robin egg blue
 189 246 254	pale sky blue
   1 136 159	teal blue
   4 217 255	neon blue
@@ -587,33 +603,37 @@ Columns: 0
 149 163 166	cool grey
   2 204 254	bright sky blue
   4 116 149	sea blue
- 83  98 103	gun metal
+ 83  98 103	gunmetal
   3 113 156	ocean blue
  63 130 157	dirty blue
 111 130 138	steel grey
   1 103 149	peacock blue
-133 163 178	blue grey
+119 161 181	greyblue
+133 163 178	bluegrey
  16 122 176	nice blue
 116 139 151	bluish grey
 107 124 133	battleship grey
   1  84 130	deep sea blue
  14 135 204	water blue
   4 133 209	cerulean
-123 200 246	light blue
+123 200 246	lightblue
   6 154 243	azure
+ 96 124 142	blue grey
  31  59  77	dark blue grey
  81 101 114	slate
  89 101 109	slate grey
  49 102 138	ugly blue
-100 125 142	grey blue
+100 125 142	grey/blue
  33  71  97	dark slate blue
 130 202 252	sky
-137 160 176	blue y grey
+137 160 176	bluey grey
  41  70  91	dark grey blue
   0  69 119	prussian blue
+149 208 252	light blue
  79 115 142	metallic blue
  80 123 156	stormy blue
 157 188 212	light grey blue
+107 139 164	grey blue
  94 129 157	greyish blue
  90 125 154	steel blue
  59 113 159	muted blue
@@ -627,12 +647,14 @@ Columns: 0
  41 118 187	bluish
   1  56 106	marine blue
  86 132 174	off blue
+117 141 163	blue/grey
 117 187 253	sky blue
  60 115 168	flat blue
  10  67 122	twilight blue
   1  65 130	darkish blue
  59  99 140	denim
 162 207 254	baby blue
+172 194 217	cloudy blue
  46  90 136	light navy blue
  39 106 179	mid blue
  55 120 191	windows blue
@@ -679,8 +701,9 @@ Columns: 0
  78  81 139	twilight
   0   2  46	dark navy blue
   3  10 167	cobalt blue
-  3   7 100	dark blue
+  3   7 100	darkblue
   2   6 111	dark royal blue
+  0   3  91	dark blue
   0   1  51	very dark blue
   2   3 226	pure blue
 253 253 254	pale grey
@@ -694,7 +717,7 @@ Columns: 0
   2   0  53	midnight blue
   3   1  45	midnight
  58  46 254	light royal blue
- 70  65 150	blue berry
+ 70  65 150	blueberry
 102  95 209	dark periwinkle
  24   5 219	ultramarine blue
  98  88 196	iris
@@ -706,15 +729,17 @@ Columns: 0
  85  57 204	blurple
  58  24 177	indigo blue
  95  52 231	purpley blue
- 98  65 199	blue y purple
+ 98  65 199	bluey purple
+ 87  41 206	blue purple
+ 99  45 233	purple blue
  31   9  84	dark indigo
  96  30 249	purplish blue
 104  50 227	burple
 112  59 231	bluish purple
- 93  33 208	purple blue
+ 93  33 208	purple/blue
 135  86 228	purpley
 102  26 238	purply blue
- 90   6 239	blue purple
+ 90   6 239	blue/purple
  81  10 201	violet blue
  93   6 233	blue violet
 206 174 250	pale violet
@@ -742,7 +767,7 @@ Columns: 0
 168 125 194	wisteria
 154  14 234	violet
 199  96 255	bright lavender
-238 207 254	palelavender
+238 207 254	pale lavender
 173  10 253	bright violet
 237 200 255	light lilac
 130 109 140	grey purple
@@ -772,20 +797,22 @@ Columns: 0
 130  95 135	dusty purple
 172  29 184	barney
 158  67 162	medium purple
-215  37 222	purple pink
+215  37 222	purple/pink
  78   5  80	plum purple
 214  72 215	pinkish purple
 251  95 252	violet pink
 148 126 148	purpley grey
+219  75 218	pink purple
  73   6  72	deep violet
 250  95 247	light magenta
 117  25 115	darkish purple
  67   5  65	eggplant purple
-239  29 231	pink purple
+239  29 231	pink/purple
 164  66 160	ugly purple
 134 111 133	purple grey
 254 208 252	pale mauve
 200 117 196	orchid
+224  63 216	purple pink
 160   4 152	barney purple
 149  46 143	warm purple
 137  69 133	light eggplant
@@ -795,7 +822,7 @@ Columns: 0
 201  76 190	pinky purple
 237  13 217	fuchsia
 255   8 232	bright magenta
-172 134 168	dustylavender
+172 134 168	dusty lavender
 200  60 185	purpley pink
 148  86 140	purplish
 132  89 126	dull purple
@@ -804,7 +831,7 @@ Columns: 0
  93  20  81	grape purple
 152  86 141	purpleish
  61   7  52	aubergine
-245   4 201	hotmagenta
+245   4 201	hot magenta
 108  52  97	grape
 126  64 113	bruise
 114   0  88	rich purple
@@ -821,12 +848,13 @@ Columns: 0
 215 103 173	pale magenta
 194   0 120	magenta
 254   1 154	neon pink
+254 131 204	bubblegum pink
 150   0  86	dark magenta
 160   2  92	deep magenta
 255   4 144	electric pink
 255   2 141	hot pink
 157   7  89	dark fuchsia
-145   9  81	red dish purple
+145   9  81	reddish purple
 255   7 137	strong pink
 130   7  71	red purple
 254  70 165	barbie pink
@@ -838,7 +866,7 @@ Columns: 0
 128   1  63	wine
 203   1  98	deep pink
 217   1 102	dark hot pink
-255 105 175	bubblegum pink
+255 105 175	bubble gum pink
 153   1  71	purple red
 153  15  75	berry
 176   1  73	raspberry
@@ -888,7 +916,7 @@ Columns: 0
 250  42  85	red pink
 255   7  58	neon red
 181  72  93	dark rose
-254  44  84	red dish pink
+254  44  84	reddish pink
 212 106 126	pinkish
 207  98 117	rose
 205 117 132	ugly pink
@@ -914,7 +942,7 @@ Columns: 0
 255 197 203	light rose
 192 115 122	dusty rose
 254 130 140	blush pink
-253 193 197	palerose
+253 193 197	pale rose
 202 123 128	dirty pink
 185  72  78	dusty red
 255   0  13	bright red
@@ -926,4 +954,3 @@ Columns: 0
 119   0   1	blood
 254   0   2	fire engine red
 254 123 124	salmon pink
-255 255 255	white

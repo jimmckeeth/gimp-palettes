@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = 'Mozilla/5.0 (compatible; link-checker)'
 IGNORED = re.compile(r'https?://(localhost\b|YOUR-NAME\.|github\.com/YOUR-NAME/)')
 GONE = {404, 410}
@@ -129,7 +129,8 @@ def main():
         sys.exit(1 if doctest.testmod().failed else 0)
 
     links = defaultdict(set)
-    for path in [*ROOT.glob('*.md'), *(ROOT / 'palettes').glob('*.gpl')]:
+    for path in [*ROOT.glob('*.md'), *(ROOT / 'scripts').glob('*.md'),
+                 *(ROOT / 'palettes').glob('*.gpl')]:
         for link in find_links(path.read_text(encoding='utf-8')):
             if not IGNORED.match(link) and (
                     not options.host or urlsplit(link).hostname in options.host):

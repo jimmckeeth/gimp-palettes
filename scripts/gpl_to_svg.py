@@ -11,7 +11,7 @@ from gpl_to_html import GimpPalette
 
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_PALETTES_DIR = os.path.join(SCRIPT_DIR, 'palettes')
+DEFAULT_PALETTES_DIR = os.path.join(os.path.dirname(SCRIPT_DIR), 'palettes')
 
 
 def find_palette_file(name):

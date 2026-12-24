@@ -7,11 +7,11 @@
 
 ### Work from the upstream repository
 
-This repository is a fork of [denilsonsa/gimp-palettes](https://github.com/denilsonsa/gimp-palettes), which **did not have a license** when it was forked. Without one, its authors keep all their rights. The MIT License here can only be granted for what was added in this fork. It does not relicense the work of Denilson Sá Maia or of the other upstream contributors, which includes most of the palette files, `gpl_to_html.py` and much of the documentation.
+This repository is a fork of [denilsonsa/gimp-palettes](https://github.com/denilsonsa/gimp-palettes), which **did not have a license** when it was forked. Without one, its authors keep all their rights. The MIT License here can only be granted for what was added in this fork. It does not relicense the work of Denilson Sá Maia or of the other upstream contributors, which includes most of the palette files, `scripts/gpl_to_html.py` and much of the documentation.
 
 ### The palettes
 
-The palettes come from many sources, and **many of them may be under different licenses or terms**. The sources are listed in [README.md](README.md#sources), and in the comments of each `.gpl` file. Check the source before you reuse a palette, in particular for commercial work.
+The palettes come from many sources, and **many of them may be under different licenses or terms**. The sources are listed in [SOURCES.md](SOURCES.md), and in the comments of each `.gpl` file. Check the source before you reuse a palette, in particular for commercial work.
 
 Names such as Pantone, RAL, HKS, NCS, Copic, Crayola, Dulux and Prismacolor are trademarks of their owners. This project is not affiliated with them. The colors are approximations, and not a replacement for the official products.
 

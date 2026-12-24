@@ -6,7 +6,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_COLUMNS = 16
 COLOR_RE = re.compile(r'\s*(\d+)\s+(\d+)\s+(\d+)(?:\s(.*))?$')
 
@@ -82,7 +82,10 @@ def main():
         sys.exit(1 if doctest.testmod().failed else 0)
 
     failed = False
-    for path in options.palettes or sorted((ROOT / 'palettes').glob('*.gpl')):
+    paths = options.palettes or sorted((ROOT / 'palettes').glob('*.gpl'))
+    if not paths:
+        parser.error('No .gpl files found in {}'.format(ROOT / 'palettes'))
+    for path in paths:
         text = path.read_bytes().decode('utf-8')
         found = problems(text)
         if not found and clean(text) != text:
@@ -90,7 +93,7 @@ def main():
                 path.write_bytes(clean(text).encode('utf-8'))
                 print('{0}: fixed'.format(path.name))
             else:
-                found = ['formatting, run ./check_palettes.py --fix']
+                found = ['formatting, run ./scripts/check_palettes.py --fix']
         for problem in found:
             failed = True
             print('{0}: {1}'.format(path.name, problem))

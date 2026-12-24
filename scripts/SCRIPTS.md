@@ -5,13 +5,13 @@ the palettes, you can ignore this document. If you want to contribute to the
 repository, these scripts can be useful. Some may need to be adapted to your
 environment.
 
-All Python scripts require Python 3. Shell scripts use `/bin/sh` (or `bash`,
-where noted) and are expected to be run from the root of this repository.
+Run the examples below from the repository root. The Python scripts require
+Python 3 and the shell script uses Bash.
 
 ## `build_site.py`
 
-Builds the online page into `public/`, from the files in [`site/`](site/) and
-every palette in `palettes/`. The [`gh-pages.yml`](.github/workflows/gh-pages.yml)
+Builds the online page into `public/`, from the files in [`site/`](../site/) and
+every palette in `palettes/`. The [`gh-pages.yml`](../.github/workflows/gh-pages.yml)
 workflow runs it and publishes the result.
 
 ```
@@ -52,7 +52,7 @@ Converts palettes to the formats of other applications. `build_site.py` uses
 it for the downloads.
 
 ```sh
-./gpl_convert.py -f adobe -d converted palettes/PICO-8.gpl
+./scripts/gpl_convert.py -f adobe -d converted palettes/PICO-8.gpl
 ```
 
 * `adobe`: Adobe Swatch Exchange (`.ase`), also for Affinity.
@@ -67,8 +67,8 @@ Checks that the palettes follow the conventions of this project. With `--fix`
 it also corrects the spacing, and adds the `Columns:` line if it is missing.
 
 ```sh
-./check_palettes.py
-./check_palettes.py --fix palettes/SomePalette.gpl
+./scripts/check_palettes.py
+./scripts/check_palettes.py --fix palettes/SomePalette.gpl
 ```
 
 ## `check_links.py`
@@ -77,14 +77,14 @@ Looks for dead links in the documentation and in the comments of the palettes,
 and suggests archived copies. Many sites refuse robots, so those that give
 other errors are listed separately, to be checked by hand. So are plain
 `http:` links, on networks that only allow `https:`. The
-[`links.yml`](.github/workflows/links.yml) workflow runs it once a month.
+[`links.yml`](../.github/workflows/links.yml) workflow runs it once a month.
 
 If a dead link has no replacement, add ` (dead)` after it, and the script will skip
 it from then on. The address still tells where the palette came from.
 
 ```sh
-./check_links.py
-./check_links.py --host en.wikipedia.org
+./scripts/check_links.py
+./scripts/check_links.py --host en.wikipedia.org
 ```
 
 ## `gpl_to_html.py`
@@ -112,10 +112,10 @@ Examples:
 
 ```sh
 # Preview every palette in the palettes/ directory.
-./gpl_to_html.py -o preview.html palettes/*.gpl
+./scripts/gpl_to_html.py -o preview.html palettes/*.gpl
 
 # Preview a single palette, printed to stdout.
-./gpl_to_html.py palettes/Windows-MFC-hexagonal.gpl
+./scripts/gpl_to_html.py palettes/Windows-MFC-hexagonal.gpl
 ```
 
 ## `gpl_to_svg.py`
@@ -151,13 +151,13 @@ Examples:
 
 ```sh
 # Generate Windows-MFC-hexagonal.svg in the current directory.
-./gpl_to_svg.py Windows-MFC-hexagonal
+./scripts/gpl_to_svg.py Windows-MFC-hexagonal
 
 # Same, but with 20px samples, and using the explicit file path.
-./gpl_to_svg.py -s 20 palettes/Windows-MFC-hexagonal.gpl
+./scripts/gpl_to_svg.py -s 20 palettes/Windows-MFC-hexagonal.gpl
 
 # Convert every palette into svg/*.svg.
-./gpl_to_svg.py -d svg
+./scripts/gpl_to_svg.py -d svg
 ```
 
 ## `sort_by_hue.py`
@@ -168,7 +168,7 @@ lightness. Lines that aren't a color (header, `Name:`, `Columns:`, comments)
 are passed through unchanged, in their original position.
 
 ```sh
-./sort_by_hue.py < palettes/SomePalette.gpl > sorted.gpl
+./scripts/sort_by_hue.py < palettes/SomePalette.gpl > sorted.gpl
 ```
 
 Note: since comment/header lines are only passed through in-place (not
@@ -183,7 +183,7 @@ color format). Useful for converting a list of hex colors (e.g. copied from
 a webpage) into the color lines of a new `.gpl` file.
 
 ```sh
-echo '#fff #FF00aa' | ./hex_to_decimal_rgb.py
+echo '#fff #FF00aa' | ./scripts/hex_to_decimal_rgb.py
 #   -> 255 255 255  255   0 170
 ```
 
@@ -207,5 +207,5 @@ everything installed on your system. Not used in CI; it's a personal
 utility for previewing palettes actually installed locally.
 
 ```sh
-./html-of-all-palettes-on-my-system.sh
+./scripts/html-of-all-palettes-on-my-system.sh
 ```

@@ -338,7 +338,7 @@ const formats = {
 /* ---------- Cards ---------- */
 
 // Finds which color of the thumbnail is under the pointer. This mirrors
-// preview_layout() in build_site.py, and the "object-fit: contain" in CSS.
+// preview_layout() in scripts/build_site.py, and the "object-fit: contain" in CSS.
 function colorUnder(ev, preview) {
     const palette = palettes && palettes.get(preview.closest('.card').id);
     if (!palette) return null;
